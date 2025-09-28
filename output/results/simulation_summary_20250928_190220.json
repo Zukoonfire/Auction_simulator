@@ -1,0 +1,7217 @@
+{
+  "auction_results": [
+    {
+      "auction_id": 1,
+      "item_id": 1,
+      "item_name": "Vintage Coin",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.805942+05:30",
+      "end_time": "2025-09-28T19:03:20.8067392+05:30",
+      "duration": 60000797200,
+      "total_bids": 31,
+      "winner_id": 1,
+      "winning_bid": 305.10826827367737,
+      "bids": [
+        {
+          "bidder_id": 23,
+          "auction_id": 1,
+          "amount": 93.53294570777567,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 1,
+          "amount": 280.3032888075791,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 1,
+          "amount": 137.9151017558535,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 69,
+          "auction_id": 1,
+          "amount": 182.9289437266681,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 1,
+          "amount": 300.7266508179322,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 39,
+          "auction_id": 1,
+          "amount": 300.7266508179322,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 36,
+          "auction_id": 1,
+          "amount": 170.58184907529304,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 1,
+          "amount": 266.454385788357,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 1,
+          "amount": 122.4890735376934,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 1,
+          "amount": 252.87795871780892,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 1,
+          "amount": 252.87795871780892,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 1,
+          "amount": 93.53294570777567,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 1,
+          "amount": 135.77113375153212,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 1,
+          "amount": 93.53294570777567,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 57,
+          "auction_id": 1,
+          "amount": 171.63733534027205,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 1,
+          "amount": 280.3032888075791,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 1,
+          "amount": 137.9151017558535,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 64,
+          "auction_id": 1,
+          "amount": 183.74579718640032,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 66,
+          "auction_id": 1,
+          "amount": 167.88024532436947,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 67,
+          "auction_id": 1,
+          "amount": 280.3032888075791,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 1,
+          "amount": 137.9151017558535,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 99,
+          "auction_id": 1,
+          "amount": 276.29394262351883,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 1,
+          "amount": 276.29394262351883,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 1,
+          "amount": 276.29394262351883,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 1,
+          "amount": 93.53294570777567,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 86,
+          "auction_id": 1,
+          "amount": 276.29394262351883,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 1,
+          "auction_id": 1,
+          "amount": 305.10826827367737,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 1,
+          "amount": 305.10826827367737,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 1,
+          "amount": 252.87795871780892,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 93,
+          "auction_id": 1,
+          "amount": 276.29394262351883,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 1,
+          "amount": 93.53294570777567,
+          "timestamp": "2025-09-28T19:02:20.9640919+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 2,
+      "item_id": 2,
+      "item_name": "Diamond Earrings",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.805942+05:30",
+      "end_time": "2025-09-28T19:03:20.806273+05:30",
+      "duration": 60000331000,
+      "total_bids": 14,
+      "winner_id": 82,
+      "winning_bid": 113.9267404022656,
+      "bids": [
+        {
+          "bidder_id": 23,
+          "auction_id": 2,
+          "amount": 58.75606339200143,
+          "timestamp": "2025-09-28T19:02:21.0642699+05:30"
+        },
+        {
+          "bidder_id": 58,
+          "auction_id": 2,
+          "amount": 78.52200641251916,
+          "timestamp": "2025-09-28T19:02:21.0642699+05:30"
+        },
+        {
+          "bidder_id": 20,
+          "auction_id": 2,
+          "amount": 82.28576996310801,
+          "timestamp": "2025-09-28T19:02:21.0642699+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 2,
+          "amount": 48.23770768003693,
+          "timestamp": "2025-09-28T19:02:21.0653978+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 2,
+          "amount": 96.68780187822499,
+          "timestamp": "2025-09-28T19:02:21.0665311+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 2,
+          "amount": 58.75606339200143,
+          "timestamp": "2025-09-28T19:02:21.0665311+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 2,
+          "amount": 113.9267404022656,
+          "timestamp": "2025-09-28T19:02:21.0671709+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 2,
+          "amount": 54.574696636754055,
+          "timestamp": "2025-09-28T19:02:21.0671709+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 2,
+          "amount": 58.75606339200143,
+          "timestamp": "2025-09-28T19:02:21.0671709+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 2,
+          "amount": 48.23770768003693,
+          "timestamp": "2025-09-28T19:02:21.0671709+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 2,
+          "amount": 48.23770768003693,
+          "timestamp": "2025-09-28T19:02:21.0678061+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 2,
+          "amount": 107.39906520352687,
+          "timestamp": "2025-09-28T19:02:21.0689168+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 2,
+          "amount": 58.75606339200143,
+          "timestamp": "2025-09-28T19:02:21.0694808+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 2,
+          "amount": 58.75606339200143,
+          "timestamp": "2025-09-28T19:02:21.0705954+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 3,
+      "item_id": 3,
+      "item_name": "Ruby Pendant",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8065412+05:30",
+      "end_time": "2025-09-28T19:03:20.8067392+05:30",
+      "duration": 60000198000,
+      "total_bids": 22,
+      "winner_id": 3,
+      "winning_bid": 864.8055491189581,
+      "bids": [
+        {
+          "bidder_id": 23,
+          "auction_id": 3,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:21.1647717+05:30"
+        },
+        {
+          "bidder_id": 47,
+          "auction_id": 3,
+          "amount": 523.548878756538,
+          "timestamp": "2025-09-28T19:02:21.1647717+05:30"
+        },
+        {
+          "bidder_id": 58,
+          "auction_id": 3,
+          "amount": 500.51702477420235,
+          "timestamp": "2025-09-28T19:02:21.1647717+05:30"
+        },
+        {
+          "bidder_id": 28,
+          "auction_id": 3,
+          "amount": 449.5635500218177,
+          "timestamp": "2025-09-28T19:02:21.1647717+05:30"
+        },
+        {
+          "bidder_id": 51,
+          "auction_id": 3,
+          "amount": 502.28494079823764,
+          "timestamp": "2025-09-28T19:02:21.1647717+05:30"
+        },
+        {
+          "bidder_id": 61,
+          "auction_id": 3,
+          "amount": 527.2680926776015,
+          "timestamp": "2025-09-28T19:02:21.1647717+05:30"
+        },
+        {
+          "bidder_id": 98,
+          "auction_id": 3,
+          "amount": 201.59265585877844,
+          "timestamp": "2025-09-28T19:02:21.1647717+05:30"
+        },
+        {
+          "bidder_id": 100,
+          "auction_id": 3,
+          "amount": 449.6481553550923,
+          "timestamp": "2025-09-28T19:02:21.1647717+05:30"
+        },
+        {
+          "bidder_id": 20,
+          "auction_id": 3,
+          "amount": 566.5456462236039,
+          "timestamp": "2025-09-28T19:02:21.1647717+05:30"
+        },
+        {
+          "bidder_id": 80,
+          "auction_id": 3,
+          "amount": 144.7686001222736,
+          "timestamp": "2025-09-28T19:02:21.1647717+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 3,
+          "amount": 387.62888914848884,
+          "timestamp": "2025-09-28T19:02:21.1656375+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 3,
+          "amount": 675.6388664901722,
+          "timestamp": "2025-09-28T19:02:21.1667611+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 3,
+          "amount": 136.77868836329316,
+          "timestamp": "2025-09-28T19:02:21.1667611+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 3,
+          "amount": 481.2858179179012,
+          "timestamp": "2025-09-28T19:02:21.1667611+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 3,
+          "amount": 387.0147102757638,
+          "timestamp": "2025-09-28T19:02:21.1673064+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 3,
+          "amount": 481.2858179179012,
+          "timestamp": "2025-09-28T19:02:21.1673064+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 3,
+          "amount": 686.9322869391746,
+          "timestamp": "2025-09-28T19:02:21.1673064+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 3,
+          "amount": 387.62888914848884,
+          "timestamp": "2025-09-28T19:02:21.1678466+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 3,
+          "amount": 387.62888914848884,
+          "timestamp": "2025-09-28T19:02:21.1678466+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 3,
+          "amount": 864.8055491189581,
+          "timestamp": "2025-09-28T19:02:21.16894+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 3,
+          "amount": 481.2858179179012,
+          "timestamp": "2025-09-28T19:02:21.1695084+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 3,
+          "amount": 481.2858179179012,
+          "timestamp": "2025-09-28T19:02:21.1720151+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 4,
+      "item_id": 4,
+      "item_name": "Emerald Ring",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8065412+05:30",
+      "end_time": "2025-09-28T19:03:20.8067392+05:30",
+      "duration": 60000198000,
+      "total_bids": 18,
+      "winner_id": 67,
+      "winning_bid": 689.1050011919054,
+      "bids": [
+        {
+          "bidder_id": 50,
+          "auction_id": 4,
+          "amount": 398.76748532038414,
+          "timestamp": "2025-09-28T19:02:21.2655256+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 4,
+          "amount": 398.76748532038414,
+          "timestamp": "2025-09-28T19:02:21.2655256+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 4,
+          "amount": 538.6523982928178,
+          "timestamp": "2025-09-28T19:02:21.266242+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 4,
+          "amount": 665.7256437930658,
+          "timestamp": "2025-09-28T19:02:21.266242+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 4,
+          "amount": 398.76748532038414,
+          "timestamp": "2025-09-28T19:02:21.266242+05:30"
+        },
+        {
+          "bidder_id": 58,
+          "auction_id": 4,
+          "amount": 542.942276843477,
+          "timestamp": "2025-09-28T19:02:21.266242+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 4,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:21.266242+05:30"
+        },
+        {
+          "bidder_id": 67,
+          "auction_id": 4,
+          "amount": 689.1050011919054,
+          "timestamp": "2025-09-28T19:02:21.2674466+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 4,
+          "amount": 260.68838036316015,
+          "timestamp": "2025-09-28T19:02:21.2674466+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 4,
+          "amount": 584.8323895977275,
+          "timestamp": "2025-09-28T19:02:21.2674466+05:30"
+        },
+        {
+          "bidder_id": 20,
+          "auction_id": 4,
+          "amount": 597.0054238207966,
+          "timestamp": "2025-09-28T19:02:21.26861+05:30"
+        },
+        {
+          "bidder_id": 1,
+          "auction_id": 4,
+          "amount": 649.6212626971125,
+          "timestamp": "2025-09-28T19:02:21.26861+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 4,
+          "amount": 143.42389182371588,
+          "timestamp": "2025-09-28T19:02:21.2691635+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 4,
+          "amount": 638.9349281521296,
+          "timestamp": "2025-09-28T19:02:21.2691635+05:30"
+        },
+        {
+          "bidder_id": 93,
+          "auction_id": 4,
+          "amount": 684.0679060417109,
+          "timestamp": "2025-09-28T19:02:21.2698451+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 4,
+          "amount": 412.59503693259427,
+          "timestamp": "2025-09-28T19:02:21.2698451+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 4,
+          "amount": 615.3955410634078,
+          "timestamp": "2025-09-28T19:02:21.2704959+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 4,
+          "amount": 641.054017437012,
+          "timestamp": "2025-09-28T19:02:21.2713329+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 5,
+      "item_id": 5,
+      "item_name": "Smart TV",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8065412+05:30",
+      "end_time": "2025-09-28T19:03:20.8067392+05:30",
+      "duration": 60000198000,
+      "total_bids": 29,
+      "winner_id": 1,
+      "winning_bid": 2527.3505980931495,
+      "bids": [
+        {
+          "bidder_id": 6,
+          "auction_id": 5,
+          "amount": 876.3066448511278,
+          "timestamp": "2025-09-28T19:02:21.3661352+05:30"
+        },
+        {
+          "bidder_id": 42,
+          "auction_id": 5,
+          "amount": 1388.5286491712156,
+          "timestamp": "2025-09-28T19:02:21.3661352+05:30"
+        },
+        {
+          "bidder_id": 32,
+          "auction_id": 5,
+          "amount": 1201.5590389613958,
+          "timestamp": "2025-09-28T19:02:21.3661352+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 5,
+          "amount": 1349.8361403986173,
+          "timestamp": "2025-09-28T19:02:21.3661352+05:30"
+        },
+        {
+          "bidder_id": 87,
+          "auction_id": 5,
+          "amount": 294.49392063016415,
+          "timestamp": "2025-09-28T19:02:21.3661352+05:30"
+        },
+        {
+          "bidder_id": 15,
+          "auction_id": 5,
+          "amount": 338.8351518484011,
+          "timestamp": "2025-09-28T19:02:21.3673904+05:30"
+        },
+        {
+          "bidder_id": 63,
+          "auction_id": 5,
+          "amount": 94.23878293447481,
+          "timestamp": "2025-09-28T19:02:21.3673904+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 5,
+          "amount": 1385.8780218040008,
+          "timestamp": "2025-09-28T19:02:21.3673904+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 5,
+          "amount": 464.7869415343784,
+          "timestamp": "2025-09-28T19:02:21.3673904+05:30"
+        },
+        {
+          "bidder_id": 39,
+          "auction_id": 5,
+          "amount": 2247.633613728823,
+          "timestamp": "2025-09-28T19:02:21.3673904+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 5,
+          "amount": 547.8248697657395,
+          "timestamp": "2025-09-28T19:02:21.3682273+05:30"
+        },
+        {
+          "bidder_id": 99,
+          "auction_id": 5,
+          "amount": 1885.9544616879202,
+          "timestamp": "2025-09-28T19:02:21.3682273+05:30"
+        },
+        {
+          "bidder_id": 67,
+          "auction_id": 5,
+          "amount": 2007.5249609740958,
+          "timestamp": "2025-09-28T19:02:21.3682273+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 5,
+          "amount": 776.13124015874,
+          "timestamp": "2025-09-28T19:02:21.3682273+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 5,
+          "amount": 266.5996976298496,
+          "timestamp": "2025-09-28T19:02:21.3682273+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 5,
+          "amount": 2157.182369178093,
+          "timestamp": "2025-09-28T19:02:21.368744+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 5,
+          "amount": 2309.5610542086415,
+          "timestamp": "2025-09-28T19:02:21.368744+05:30"
+        },
+        {
+          "bidder_id": 86,
+          "auction_id": 5,
+          "amount": 2309.5610542086415,
+          "timestamp": "2025-09-28T19:02:21.368744+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 5,
+          "amount": 1974.5205093313168,
+          "timestamp": "2025-09-28T19:02:21.3692998+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 5,
+          "amount": 132.73806537424892,
+          "timestamp": "2025-09-28T19:02:21.3692998+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 5,
+          "amount": 1406.5249368836999,
+          "timestamp": "2025-09-28T19:02:21.3692998+05:30"
+        },
+        {
+          "bidder_id": 1,
+          "auction_id": 5,
+          "amount": 2527.3505980931495,
+          "timestamp": "2025-09-28T19:02:21.3692998+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 5,
+          "amount": 1027.3356438740998,
+          "timestamp": "2025-09-28T19:02:21.3692998+05:30"
+        },
+        {
+          "bidder_id": 93,
+          "auction_id": 5,
+          "amount": 1311.6041807832894,
+          "timestamp": "2025-09-28T19:02:21.3698594+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 5,
+          "amount": 387.0147102757638,
+          "timestamp": "2025-09-28T19:02:21.3698594+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 5,
+          "amount": 1191.9176741496012,
+          "timestamp": "2025-09-28T19:02:21.3706977+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 5,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:21.3706977+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 5,
+          "amount": 1027.3356438740998,
+          "timestamp": "2025-09-28T19:02:21.3719491+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 5,
+          "amount": 2045.6093399081872,
+          "timestamp": "2025-09-28T19:02:21.3719491+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 6,
+      "item_id": 6,
+      "item_name": "Comic Book",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8070945+05:30",
+      "end_time": "2025-09-28T19:03:20.8073196+05:30",
+      "duration": 60000225100,
+      "total_bids": 15,
+      "winner_id": 33,
+      "winning_bid": 23.682856748923665,
+      "bids": [
+        {
+          "bidder_id": 69,
+          "auction_id": 6,
+          "amount": 19.19395783268201,
+          "timestamp": "2025-09-28T19:02:21.4681815+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 6,
+          "amount": 11.927501006372552,
+          "timestamp": "2025-09-28T19:02:21.4681815+05:30"
+        },
+        {
+          "bidder_id": 36,
+          "auction_id": 6,
+          "amount": 19.448354283931163,
+          "timestamp": "2025-09-28T19:02:21.4681815+05:30"
+        },
+        {
+          "bidder_id": 64,
+          "auction_id": 6,
+          "amount": 19.268238249006437,
+          "timestamp": "2025-09-28T19:02:21.468997+05:30"
+        },
+        {
+          "bidder_id": 57,
+          "auction_id": 6,
+          "amount": 18.245896774849,
+          "timestamp": "2025-09-28T19:02:21.468997+05:30"
+        },
+        {
+          "bidder_id": 66,
+          "auction_id": 6,
+          "amount": 17.82550726282105,
+          "timestamp": "2025-09-28T19:02:21.468997+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 6,
+          "amount": 11.927501006372552,
+          "timestamp": "2025-09-28T19:02:21.468997+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 6,
+          "amount": 20.585277347481192,
+          "timestamp": "2025-09-28T19:02:21.4696706+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 6,
+          "amount": 19.475497371626783,
+          "timestamp": "2025-09-28T19:02:21.4696706+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 6,
+          "amount": 19.475497371626783,
+          "timestamp": "2025-09-28T19:02:21.4696706+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 6,
+          "amount": 23.682856748923665,
+          "timestamp": "2025-09-28T19:02:21.470303+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 6,
+          "amount": 20.590034736029963,
+          "timestamp": "2025-09-28T19:02:21.470303+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 6,
+          "amount": 20.585277347481192,
+          "timestamp": "2025-09-28T19:02:21.470303+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 6,
+          "amount": 14.909858886134963,
+          "timestamp": "2025-09-28T19:02:21.4708896+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 6,
+          "amount": 21.34612055130633,
+          "timestamp": "2025-09-28T19:02:21.4722117+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 7,
+      "item_id": 7,
+      "item_name": "Silver Bracelet",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8070945+05:30",
+      "end_time": "2025-09-28T19:03:20.8073196+05:30",
+      "duration": 60000225100,
+      "total_bids": 9,
+      "winner_id": 20,
+      "winning_bid": 1101.0314225432123,
+      "bids": [
+        {
+          "bidder_id": 20,
+          "auction_id": 7,
+          "amount": 1101.0314225432123,
+          "timestamp": "2025-09-28T19:02:21.5693293+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 7,
+          "amount": 702.3740360021625,
+          "timestamp": "2025-09-28T19:02:21.5693293+05:30"
+        },
+        {
+          "bidder_id": 58,
+          "auction_id": 7,
+          "amount": 998.7280392763935,
+          "timestamp": "2025-09-28T19:02:21.5693293+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 7,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:21.5693293+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 7,
+          "amount": 702.3740360021625,
+          "timestamp": "2025-09-28T19:02:21.5706108+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 7,
+          "amount": 616.1432738926849,
+          "timestamp": "2025-09-28T19:02:21.5706108+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 7,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:21.5712929+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 7,
+          "amount": 471.81371694578314,
+          "timestamp": "2025-09-28T19:02:21.5712929+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 7,
+          "amount": 616.1432738926849,
+          "timestamp": "2025-09-28T19:02:21.5725569+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 8,
+      "item_id": 8,
+      "item_name": "Vinyl Record",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8070945+05:30",
+      "end_time": "2025-09-28T19:03:20.8073196+05:30",
+      "duration": 60000225100,
+      "total_bids": 28,
+      "winner_id": 41,
+      "winning_bid": 26.4616018026946,
+      "bids": [
+        {
+          "bidder_id": 50,
+          "auction_id": 8,
+          "amount": 12.927579902346123,
+          "timestamp": "2025-09-28T19:02:21.6689342+05:30"
+        },
+        {
+          "bidder_id": 69,
+          "auction_id": 8,
+          "amount": 21.48035572468998,
+          "timestamp": "2025-09-28T19:02:21.6689342+05:30"
+        },
+        {
+          "bidder_id": 64,
+          "auction_id": 8,
+          "amount": 21.556453859170162,
+          "timestamp": "2025-09-28T19:02:21.6696052+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 8,
+          "amount": 15.279159082385668,
+          "timestamp": "2025-09-28T19:02:21.6702744+05:30"
+        },
+        {
+          "bidder_id": 36,
+          "auction_id": 8,
+          "amount": 21.96292674841198,
+          "timestamp": "2025-09-28T19:02:21.6702744+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 8,
+          "amount": 25.755511194734883,
+          "timestamp": "2025-09-28T19:02:21.6702744+05:30"
+        },
+        {
+          "bidder_id": 57,
+          "auction_id": 8,
+          "amount": 21.124746834595886,
+          "timestamp": "2025-09-28T19:02:21.6702744+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 8,
+          "amount": 23.657280602375927,
+          "timestamp": "2025-09-28T19:02:21.6702744+05:30"
+        },
+        {
+          "bidder_id": 67,
+          "auction_id": 8,
+          "amount": 23.657280602375927,
+          "timestamp": "2025-09-28T19:02:21.6702744+05:30"
+        },
+        {
+          "bidder_id": 99,
+          "auction_id": 8,
+          "amount": 24.556515933383967,
+          "timestamp": "2025-09-28T19:02:21.6702744+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 8,
+          "amount": 24.92140062802786,
+          "timestamp": "2025-09-28T19:02:21.6708757+05:30"
+        },
+        {
+          "bidder_id": 66,
+          "auction_id": 8,
+          "amount": 20.078417762469385,
+          "timestamp": "2025-09-28T19:02:21.6708757+05:30"
+        },
+        {
+          "bidder_id": 86,
+          "auction_id": 8,
+          "amount": 24.556515933383967,
+          "timestamp": "2025-09-28T19:02:21.6708757+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 8,
+          "amount": 8.683990597882449,
+          "timestamp": "2025-09-28T19:02:21.6708757+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 8,
+          "amount": 12.625886035100372,
+          "timestamp": "2025-09-28T19:02:21.6714983+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 8,
+          "amount": 26.4616018026946,
+          "timestamp": "2025-09-28T19:02:21.6714983+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 8,
+          "amount": 25.485083258010796,
+          "timestamp": "2025-09-28T19:02:21.6714983+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 8,
+          "amount": 12.625886035100372,
+          "timestamp": "2025-09-28T19:02:21.6714983+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 8,
+          "amount": 15.279159082385668,
+          "timestamp": "2025-09-28T19:02:21.6714983+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 8,
+          "amount": 25.936381573161448,
+          "timestamp": "2025-09-28T19:02:21.6714983+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 8,
+          "amount": 26.4616018026946,
+          "timestamp": "2025-09-28T19:02:21.6714983+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 8,
+          "amount": 25.755511194734883,
+          "timestamp": "2025-09-28T19:02:21.6720357+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 8,
+          "amount": 24.92140062802786,
+          "timestamp": "2025-09-28T19:02:21.6720357+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 8,
+          "amount": 11.928105187844327,
+          "timestamp": "2025-09-28T19:02:21.6720357+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 8,
+          "amount": 8.683990597882449,
+          "timestamp": "2025-09-28T19:02:21.6726619+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 8,
+          "amount": 25.54647949469575,
+          "timestamp": "2025-09-28T19:02:21.6726619+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 8,
+          "amount": 12.625886035100372,
+          "timestamp": "2025-09-28T19:02:21.6726619+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 8,
+          "amount": 8.683990597882449,
+          "timestamp": "2025-09-28T19:02:21.6734021+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 9,
+      "item_id": 9,
+      "item_name": "Tablet",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.807648+05:30",
+      "end_time": "2025-09-28T19:03:20.8085288+05:30",
+      "duration": 60000880800,
+      "total_bids": 43,
+      "winner_id": 82,
+      "winning_bid": 962.7993681502646,
+      "bids": [
+        {
+          "bidder_id": 62,
+          "auction_id": 9,
+          "amount": 304.1526923479785,
+          "timestamp": "2025-09-28T19:02:21.7690164+05:30"
+        },
+        {
+          "bidder_id": 77,
+          "auction_id": 9,
+          "amount": 394.3549322275637,
+          "timestamp": "2025-09-28T19:02:21.7690164+05:30"
+        },
+        {
+          "bidder_id": 70,
+          "auction_id": 9,
+          "amount": 505.52690188616594,
+          "timestamp": "2025-09-28T19:02:21.7690164+05:30"
+        },
+        {
+          "bidder_id": 96,
+          "auction_id": 9,
+          "amount": 537.1056118455606,
+          "timestamp": "2025-09-28T19:02:21.7690164+05:30"
+        },
+        {
+          "bidder_id": 12,
+          "auction_id": 9,
+          "amount": 412.3707668114934,
+          "timestamp": "2025-09-28T19:02:21.7690164+05:30"
+        },
+        {
+          "bidder_id": 46,
+          "auction_id": 9,
+          "amount": 599.7986187995729,
+          "timestamp": "2025-09-28T19:02:21.7690164+05:30"
+        },
+        {
+          "bidder_id": 49,
+          "auction_id": 9,
+          "amount": 470.49273070743214,
+          "timestamp": "2025-09-28T19:02:21.7690164+05:30"
+        },
+        {
+          "bidder_id": 26,
+          "auction_id": 9,
+          "amount": 426.8768173485481,
+          "timestamp": "2025-09-28T19:02:21.7690164+05:30"
+        },
+        {
+          "bidder_id": 47,
+          "auction_id": 9,
+          "amount": 472.0141952537514,
+          "timestamp": "2025-09-28T19:02:21.7690164+05:30"
+        },
+        {
+          "bidder_id": 100,
+          "auction_id": 9,
+          "amount": 469.5086390458644,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 6,
+          "auction_id": 9,
+          "amount": 276.85980068993985,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 28,
+          "auction_id": 9,
+          "amount": 432.777093336114,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 61,
+          "auction_id": 9,
+          "amount": 550.5567289820718,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 15,
+          "auction_id": 9,
+          "amount": 353.92077542490995,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 98,
+          "auction_id": 9,
+          "amount": 227.44960852897057,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 32,
+          "auction_id": 9,
+          "amount": 475.40563451114724,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 87,
+          "auction_id": 9,
+          "amount": 289.2546217866495,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 9,
+          "amount": 496.89709440981306,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 51,
+          "auction_id": 9,
+          "amount": 487.9098487734441,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 42,
+          "auction_id": 9,
+          "amount": 511.63142418664575,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 80,
+          "auction_id": 9,
+          "amount": 161.73006627239113,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 63,
+          "auction_id": 9,
+          "amount": 90.79436750720643,
+          "timestamp": "2025-09-28T19:02:21.7697378+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 9,
+          "amount": 510.6220500472334,
+          "timestamp": "2025-09-28T19:02:21.770838+05:30"
+        },
+        {
+          "bidder_id": 39,
+          "auction_id": 9,
+          "amount": 859.0970148337253,
+          "timestamp": "2025-09-28T19:02:21.770838+05:30"
+        },
+        {
+          "bidder_id": 67,
+          "auction_id": 9,
+          "amount": 837.2680201167847,
+          "timestamp": "2025-09-28T19:02:21.770838+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 9,
+          "amount": 518.6552215117889,
+          "timestamp": "2025-09-28T19:02:21.770838+05:30"
+        },
+        {
+          "bidder_id": 99,
+          "auction_id": 9,
+          "amount": 818.0331734117686,
+          "timestamp": "2025-09-28T19:02:21.770838+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 9,
+          "amount": 782.4248293494134,
+          "timestamp": "2025-09-28T19:02:21.770838+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 9,
+          "amount": 499.1640343244876,
+          "timestamp": "2025-09-28T19:02:21.7714+05:30"
+        },
+        {
+          "bidder_id": 86,
+          "auction_id": 9,
+          "amount": 818.0331734117686,
+          "timestamp": "2025-09-28T19:02:21.7714+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 9,
+          "amount": 440.44109226380186,
+          "timestamp": "2025-09-28T19:02:21.7714+05:30"
+        },
+        {
+          "bidder_id": 1,
+          "auction_id": 9,
+          "amount": 808.9162710639423,
+          "timestamp": "2025-09-28T19:02:21.7714+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 9,
+          "amount": 782.4248293494134,
+          "timestamp": "2025-09-28T19:02:21.7714+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 9,
+          "amount": 149.7554829291607,
+          "timestamp": "2025-09-28T19:02:21.7719843+05:30"
+        },
+        {
+          "bidder_id": 93,
+          "auction_id": 9,
+          "amount": 818.0331734117686,
+          "timestamp": "2025-09-28T19:02:21.7719843+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 9,
+          "amount": 278.8343759797964,
+          "timestamp": "2025-09-28T19:02:21.7719843+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 9,
+          "amount": 962.7993681502646,
+          "timestamp": "2025-09-28T19:02:21.7719843+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 9,
+          "amount": 811.7491203180471,
+          "timestamp": "2025-09-28T19:02:21.7719843+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 9,
+          "amount": 782.4248293494134,
+          "timestamp": "2025-09-28T19:02:21.7726583+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 9,
+          "amount": 786.5198764011558,
+          "timestamp": "2025-09-28T19:02:21.7726583+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 9,
+          "amount": 790.7854274902853,
+          "timestamp": "2025-09-28T19:02:21.7732979+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 9,
+          "amount": 440.44109226380186,
+          "timestamp": "2025-09-28T19:02:21.7732979+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 9,
+          "amount": 440.44109226380186,
+          "timestamp": "2025-09-28T19:02:21.77396+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 10,
+      "item_id": 10,
+      "item_name": "Wireless Headphones",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.807648+05:30",
+      "end_time": "2025-09-28T19:03:20.8085288+05:30",
+      "duration": 60000880800,
+      "total_bids": 14,
+      "winner_id": 42,
+      "winning_bid": 266.89847077287914,
+      "bids": [
+        {
+          "bidder_id": 6,
+          "auction_id": 10,
+          "amount": 122.67813251251745,
+          "timestamp": "2025-09-28T19:02:21.8702984+05:30"
+        },
+        {
+          "bidder_id": 15,
+          "auction_id": 10,
+          "amount": 246.50361343264223,
+          "timestamp": "2025-09-28T19:02:21.8710704+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 10,
+          "amount": 138.37068273473227,
+          "timestamp": "2025-09-28T19:02:21.8710704+05:30"
+        },
+        {
+          "bidder_id": 87,
+          "auction_id": 10,
+          "amount": 249.33067165413442,
+          "timestamp": "2025-09-28T19:02:21.8716982+05:30"
+        },
+        {
+          "bidder_id": 32,
+          "auction_id": 10,
+          "amount": 245.32635578901147,
+          "timestamp": "2025-09-28T19:02:21.8716982+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 10,
+          "amount": 138.37068273473227,
+          "timestamp": "2025-09-28T19:02:21.8724316+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 10,
+          "amount": 259.99541960190254,
+          "timestamp": "2025-09-28T19:02:21.8724316+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 10,
+          "amount": 139.64731523477312,
+          "timestamp": "2025-09-28T19:02:21.8724316+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 10,
+          "amount": 139.64731523477312,
+          "timestamp": "2025-09-28T19:02:21.8724316+05:30"
+        },
+        {
+          "bidder_id": 42,
+          "auction_id": 10,
+          "amount": 266.89847077287914,
+          "timestamp": "2025-09-28T19:02:21.8730649+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 10,
+          "amount": 170.15857017680767,
+          "timestamp": "2025-09-28T19:02:21.8730649+05:30"
+        },
+        {
+          "bidder_id": 63,
+          "auction_id": 10,
+          "amount": 93.01619902653387,
+          "timestamp": "2025-09-28T19:02:21.8736981+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 10,
+          "amount": 139.64731523477312,
+          "timestamp": "2025-09-28T19:02:21.8736981+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 10,
+          "amount": 266.4255777780462,
+          "timestamp": "2025-09-28T19:02:21.8736981+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 11,
+      "item_id": 11,
+      "item_name": "Abstract Painting",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8082458+05:30",
+      "end_time": "2025-09-28T19:03:20.8085288+05:30",
+      "duration": 60000283000,
+      "total_bids": 33,
+      "winner_id": 3,
+      "winning_bid": 26.364353221003068,
+      "bids": [
+        {
+          "bidder_id": 83,
+          "auction_id": 11,
+          "amount": 13.635182924122125,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 17,
+          "auction_id": 11,
+          "amount": 13.20388314361307,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 72,
+          "auction_id": 11,
+          "amount": 13.635182924122125,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 2,
+          "auction_id": 11,
+          "amount": 14.025274207043472,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 18,
+          "auction_id": 11,
+          "amount": 13.20388314361307,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 76,
+          "auction_id": 11,
+          "amount": 13.635182924122125,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 24,
+          "auction_id": 11,
+          "amount": 13.20388314361307,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 89,
+          "auction_id": 11,
+          "amount": 13.572130624532303,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 45,
+          "auction_id": 11,
+          "amount": 13.956367446732774,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 21,
+          "auction_id": 11,
+          "amount": 13.20388314361307,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 92,
+          "auction_id": 11,
+          "amount": 13.572130624532303,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 10,
+          "auction_id": 11,
+          "amount": 13.20388314361307,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 84,
+          "auction_id": 11,
+          "amount": 13.635182924122125,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 54,
+          "auction_id": 11,
+          "amount": 13.956367446732774,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 37,
+          "auction_id": 11,
+          "amount": 13.20388314361307,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 6,
+          "auction_id": 11,
+          "amount": 13.740387098209892,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 52,
+          "auction_id": 11,
+          "amount": 13.956367446732774,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 71,
+          "auction_id": 11,
+          "amount": 13.635182924122125,
+          "timestamp": "2025-09-28T19:02:21.9703808+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 11,
+          "amount": 11.248693581712672,
+          "timestamp": "2025-09-28T19:02:21.9711752+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 11,
+          "amount": 11.248693581712672,
+          "timestamp": "2025-09-28T19:02:21.971714+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 11,
+          "amount": 22.15513090127914,
+          "timestamp": "2025-09-28T19:02:21.972535+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 11,
+          "amount": 22.64546172240899,
+          "timestamp": "2025-09-28T19:02:21.9741632+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 11,
+          "amount": 26.11138177868362,
+          "timestamp": "2025-09-28T19:02:21.9762304+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 11,
+          "amount": 10.817040771031044,
+          "timestamp": "2025-09-28T19:02:21.9762304+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 11,
+          "amount": 25.290454723969237,
+          "timestamp": "2025-09-28T19:02:21.9769158+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 11,
+          "amount": 22.275929928608374,
+          "timestamp": "2025-09-28T19:02:21.9769158+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 11,
+          "amount": 22.275929928608374,
+          "timestamp": "2025-09-28T19:02:21.9776345+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 11,
+          "amount": 26.17170073594985,
+          "timestamp": "2025-09-28T19:02:21.9776345+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 11,
+          "amount": 22.090518867346947,
+          "timestamp": "2025-09-28T19:02:21.9776345+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 11,
+          "amount": 26.364353221003068,
+          "timestamp": "2025-09-28T19:02:21.9789419+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 11,
+          "amount": 10.817040771031044,
+          "timestamp": "2025-09-28T19:02:21.9789419+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 11,
+          "amount": 10.817040771031044,
+          "timestamp": "2025-09-28T19:02:21.9789419+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 11,
+          "amount": 26.11138177868362,
+          "timestamp": "2025-09-28T19:02:21.9789419+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 12,
+      "item_id": 12,
+      "item_name": "Digital Camera",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8082458+05:30",
+      "end_time": "2025-09-28T19:03:20.8085288+05:30",
+      "duration": 60000283000,
+      "total_bids": 11,
+      "winner_id": 55,
+      "winning_bid": 1497.3674587449232,
+      "bids": [
+        {
+          "bidder_id": 50,
+          "auction_id": 12,
+          "amount": 458.4028541671442,
+          "timestamp": "2025-09-28T19:02:22.0710957+05:30"
+        },
+        {
+          "bidder_id": 15,
+          "auction_id": 12,
+          "amount": 359.1611061764043,
+          "timestamp": "2025-09-28T19:02:22.071835+05:30"
+        },
+        {
+          "bidder_id": 32,
+          "auction_id": 12,
+          "amount": 1358.8313048623704,
+          "timestamp": "2025-09-28T19:02:22.071835+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 12,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:22.0729481+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 12,
+          "amount": 968.8582004954944,
+          "timestamp": "2025-09-28T19:02:22.0729481+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 12,
+          "amount": 387.0147102757638,
+          "timestamp": "2025-09-28T19:02:22.0737137+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 12,
+          "amount": 1171.8100769024136,
+          "timestamp": "2025-09-28T19:02:22.0737137+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 12,
+          "amount": 1429.817932087315,
+          "timestamp": "2025-09-28T19:02:22.0737137+05:30"
+        },
+        {
+          "bidder_id": 42,
+          "auction_id": 12,
+          "amount": 1481.7468132665117,
+          "timestamp": "2025-09-28T19:02:22.0737137+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 12,
+          "amount": 1497.3674587449232,
+          "timestamp": "2025-09-28T19:02:22.0746054+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 12,
+          "amount": 968.8582004954944,
+          "timestamp": "2025-09-28T19:02:22.0746054+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 13,
+      "item_id": 13,
+      "item_name": "Photography Print",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8082458+05:30",
+      "end_time": "2025-09-28T19:03:20.8085288+05:30",
+      "duration": 60000283000,
+      "total_bids": 24,
+      "winner_id": 29,
+      "winning_bid": 5150.244964877702,
+      "bids": [
+        {
+          "bidder_id": 61,
+          "auction_id": 13,
+          "amount": 2438.1039582444155,
+          "timestamp": "2025-09-28T19:02:22.1722705+05:30"
+        },
+        {
+          "bidder_id": 98,
+          "auction_id": 13,
+          "amount": 207.57189689942106,
+          "timestamp": "2025-09-28T19:02:22.1722705+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 13,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:22.1722705+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 13,
+          "amount": 872.2728960081635,
+          "timestamp": "2025-09-28T19:02:22.1734633+05:30"
+        },
+        {
+          "bidder_id": 6,
+          "auction_id": 13,
+          "amount": 1411.1175499888482,
+          "timestamp": "2025-09-28T19:02:22.1741432+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 13,
+          "amount": 1475.8475695312036,
+          "timestamp": "2025-09-28T19:02:22.1748117+05:30"
+        },
+        {
+          "bidder_id": 67,
+          "auction_id": 13,
+          "amount": 4645.899684797797,
+          "timestamp": "2025-09-28T19:02:22.1748117+05:30"
+        },
+        {
+          "bidder_id": 39,
+          "auction_id": 13,
+          "amount": 4235.282227143833,
+          "timestamp": "2025-09-28T19:02:22.1756662+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 13,
+          "amount": 518.2016324699371,
+          "timestamp": "2025-09-28T19:02:22.1756662+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 13,
+          "amount": 1897.0186482912434,
+          "timestamp": "2025-09-28T19:02:22.1756662+05:30"
+        },
+        {
+          "bidder_id": 99,
+          "auction_id": 13,
+          "amount": 1718.4335535021814,
+          "timestamp": "2025-09-28T19:02:22.1763703+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 13,
+          "amount": 5150.244964877702,
+          "timestamp": "2025-09-28T19:02:22.1763703+05:30"
+        },
+        {
+          "bidder_id": 1,
+          "auction_id": 13,
+          "amount": 4062.3990670211174,
+          "timestamp": "2025-09-28T19:02:22.1770028+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 13,
+          "amount": 596.9122808702831,
+          "timestamp": "2025-09-28T19:02:22.1770028+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 13,
+          "amount": 1542.8417300355638,
+          "timestamp": "2025-09-28T19:02:22.1770028+05:30"
+        },
+        {
+          "bidder_id": 86,
+          "auction_id": 13,
+          "amount": 3174.018939837689,
+          "timestamp": "2025-09-28T19:02:22.1770028+05:30"
+        },
+        {
+          "bidder_id": 93,
+          "auction_id": 13,
+          "amount": 1279.8152365788924,
+          "timestamp": "2025-09-28T19:02:22.1781817+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 13,
+          "amount": 1281.9435842386263,
+          "timestamp": "2025-09-28T19:02:22.1781817+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 13,
+          "amount": 4728.1708188129915,
+          "timestamp": "2025-09-28T19:02:22.1781817+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 13,
+          "amount": 146.26325518720896,
+          "timestamp": "2025-09-28T19:02:22.1781817+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 13,
+          "amount": 259.22310450160904,
+          "timestamp": "2025-09-28T19:02:22.1781817+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 13,
+          "amount": 754.6563306833484,
+          "timestamp": "2025-09-28T19:02:22.1781817+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 13,
+          "amount": 4192.162160693866,
+          "timestamp": "2025-09-28T19:02:22.1795367+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 13,
+          "amount": 2597.4941665286256,
+          "timestamp": "2025-09-28T19:02:22.1807287+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 14,
+      "item_id": 14,
+      "item_name": "Laptop",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8088498+05:30",
+      "end_time": "2025-09-28T19:03:20.8091825+05:30",
+      "duration": 60000332700,
+      "total_bids": 50,
+      "winner_id": 67,
+      "winning_bid": 269.59833896312847,
+      "bids": [
+        {
+          "bidder_id": 46,
+          "auction_id": 14,
+          "amount": 167.4257559299364,
+          "timestamp": "2025-09-28T19:02:22.2719318+05:30"
+        },
+        {
+          "bidder_id": 65,
+          "auction_id": 14,
+          "amount": 160.1629066580479,
+          "timestamp": "2025-09-28T19:02:22.2719318+05:30"
+        },
+        {
+          "bidder_id": 100,
+          "auction_id": 14,
+          "amount": 122.59503663983703,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 96,
+          "auction_id": 14,
+          "amount": 184.95079935478603,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 60,
+          "auction_id": 14,
+          "amount": 184.76892274533137,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 28,
+          "auction_id": 14,
+          "amount": 140.15368440862267,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 47,
+          "auction_id": 14,
+          "amount": 139.24116913147623,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 12,
+          "auction_id": 14,
+          "amount": 121.91506677976378,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 62,
+          "auction_id": 14,
+          "amount": 165.67530084775552,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 77,
+          "auction_id": 14,
+          "amount": 180.51968702476697,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 70,
+          "auction_id": 14,
+          "amount": 162.0929160808308,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 49,
+          "auction_id": 14,
+          "amount": 149.4472782221637,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 26,
+          "auction_id": 14,
+          "amount": 126.2781822828244,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 90,
+          "auction_id": 14,
+          "amount": 119.5937292021269,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 32,
+          "auction_id": 14,
+          "amount": 138.68439605930095,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 87,
+          "auction_id": 14,
+          "amount": 141.134799607895,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 15,
+          "auction_id": 14,
+          "amount": 139.41627846421287,
+          "timestamp": "2025-09-28T19:02:22.2723598+05:30"
+        },
+        {
+          "bidder_id": 98,
+          "auction_id": 14,
+          "amount": 158.84141408998838,
+          "timestamp": "2025-09-28T19:02:22.2729248+05:30"
+        },
+        {
+          "bidder_id": 61,
+          "auction_id": 14,
+          "amount": 135.6968502886533,
+          "timestamp": "2025-09-28T19:02:22.2729248+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 14,
+          "amount": 78.95414936971552,
+          "timestamp": "2025-09-28T19:02:22.2729248+05:30"
+        },
+        {
+          "bidder_id": 51,
+          "auction_id": 14,
+          "amount": 145.83228186807904,
+          "timestamp": "2025-09-28T19:02:22.2735151+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 14,
+          "amount": 78.95414936971552,
+          "timestamp": "2025-09-28T19:02:22.2735151+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 14,
+          "amount": 112.20214040858129,
+          "timestamp": "2025-09-28T19:02:22.2735151+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 14,
+          "amount": 112.20214040858129,
+          "timestamp": "2025-09-28T19:02:22.2735151+05:30"
+        },
+        {
+          "bidder_id": 80,
+          "auction_id": 14,
+          "amount": 132.51706587960254,
+          "timestamp": "2025-09-28T19:02:22.2746662+05:30"
+        },
+        {
+          "bidder_id": 63,
+          "auction_id": 14,
+          "amount": 95.38521954454421,
+          "timestamp": "2025-09-28T19:02:22.2752537+05:30"
+        },
+        {
+          "bidder_id": 42,
+          "auction_id": 14,
+          "amount": 154.23228725221108,
+          "timestamp": "2025-09-28T19:02:22.2752537+05:30"
+        },
+        {
+          "bidder_id": 67,
+          "auction_id": 14,
+          "amount": 269.59833896312847,
+          "timestamp": "2025-09-28T19:02:22.2752537+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 14,
+          "amount": 142.04903942542091,
+          "timestamp": "2025-09-28T19:02:22.2752537+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 14,
+          "amount": 112.20214040858129,
+          "timestamp": "2025-09-28T19:02:22.2758066+05:30"
+        },
+        {
+          "bidder_id": 39,
+          "auction_id": 14,
+          "amount": 243.21816882212423,
+          "timestamp": "2025-09-28T19:02:22.2758066+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 14,
+          "amount": 145.88694162156153,
+          "timestamp": "2025-09-28T19:02:22.2758066+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 14,
+          "amount": 269.59833896312847,
+          "timestamp": "2025-09-28T19:02:22.2758066+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 14,
+          "amount": 238.390679412833,
+          "timestamp": "2025-09-28T19:02:22.2764322+05:30"
+        },
+        {
+          "bidder_id": 99,
+          "auction_id": 14,
+          "amount": 259.0728533519503,
+          "timestamp": "2025-09-28T19:02:22.2764322+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 14,
+          "amount": 120.73391372695359,
+          "timestamp": "2025-09-28T19:02:22.2770191+05:30"
+        },
+        {
+          "bidder_id": 1,
+          "auction_id": 14,
+          "amount": 234.05012045322326,
+          "timestamp": "2025-09-28T19:02:22.2770191+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 14,
+          "amount": 212.84769360750047,
+          "timestamp": "2025-09-28T19:02:22.2770191+05:30"
+        },
+        {
+          "bidder_id": 86,
+          "auction_id": 14,
+          "amount": 259.0728533519503,
+          "timestamp": "2025-09-28T19:02:22.2776141+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 14,
+          "amount": 238.390679412833,
+          "timestamp": "2025-09-28T19:02:22.2776141+05:30"
+        },
+        {
+          "bidder_id": 93,
+          "auction_id": 14,
+          "amount": 259.0728533519503,
+          "timestamp": "2025-09-28T19:02:22.2787416+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 14,
+          "amount": 131.96582914294143,
+          "timestamp": "2025-09-28T19:02:22.2793033+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 14,
+          "amount": 247.17883882870657,
+          "timestamp": "2025-09-28T19:02:22.2793033+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 14,
+          "amount": 260.6097148437892,
+          "timestamp": "2025-09-28T19:02:22.2793033+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 14,
+          "amount": 202.39007470380608,
+          "timestamp": "2025-09-28T19:02:22.2793033+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 14,
+          "amount": 213.47186746374868,
+          "timestamp": "2025-09-28T19:02:22.2798783+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 14,
+          "amount": 120.73391372695359,
+          "timestamp": "2025-09-28T19:02:22.2798783+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 14,
+          "amount": 202.39007470380608,
+          "timestamp": "2025-09-28T19:02:22.2798783+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 14,
+          "amount": 120.73391372695359,
+          "timestamp": "2025-09-28T19:02:22.281017+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 14,
+          "amount": 212.84769360750047,
+          "timestamp": "2025-09-28T19:02:22.2815653+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 15,
+      "item_id": 15,
+      "item_name": "Laptop",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8088498+05:30",
+      "end_time": "2025-09-28T19:03:20.8091825+05:30",
+      "duration": 60000332700,
+      "total_bids": 13,
+      "winner_id": 42,
+      "winning_bid": 1562.2124514702987,
+      "bids": [
+        {
+          "bidder_id": 53,
+          "auction_id": 15,
+          "amount": 817.0873798792389,
+          "timestamp": "2025-09-28T19:02:22.3750887+05:30"
+        },
+        {
+          "bidder_id": 15,
+          "auction_id": 15,
+          "amount": 338.1997374232491,
+          "timestamp": "2025-09-28T19:02:22.3750887+05:30"
+        },
+        {
+          "bidder_id": 32,
+          "auction_id": 15,
+          "amount": 1291.0621881200793,
+          "timestamp": "2025-09-28T19:02:22.3750887+05:30"
+        },
+        {
+          "bidder_id": 87,
+          "auction_id": 15,
+          "amount": 302.1288200084342,
+          "timestamp": "2025-09-28T19:02:22.3750887+05:30"
+        },
+        {
+          "bidder_id": 42,
+          "auction_id": 15,
+          "amount": 1562.2124514702987,
+          "timestamp": "2025-09-28T19:02:22.3773101+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 15,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:22.3773101+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 15,
+          "amount": 1245.5038974295514,
+          "timestamp": "2025-09-28T19:02:22.3773101+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 15,
+          "amount": 1396.2752721105594,
+          "timestamp": "2025-09-28T19:02:22.3778944+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 15,
+          "amount": 1475.1131489859467,
+          "timestamp": "2025-09-28T19:02:22.3785673+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 15,
+          "amount": 1245.5038974295514,
+          "timestamp": "2025-09-28T19:02:22.3785673+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 15,
+          "amount": 779.2766869969452,
+          "timestamp": "2025-09-28T19:02:22.3798139+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 15,
+          "amount": 779.2766869969452,
+          "timestamp": "2025-09-28T19:02:22.3823432+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 15,
+          "amount": 779.2766869969452,
+          "timestamp": "2025-09-28T19:02:22.3823432+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 16,
+      "item_id": 16,
+      "item_name": "Digital Art",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8094009+05:30",
+      "end_time": "2025-09-28T19:03:20.8099201+05:30",
+      "duration": 60000519200,
+      "total_bids": 33,
+      "winner_id": 39,
+      "winning_bid": 2005.629490882741,
+      "bids": [
+        {
+          "bidder_id": 98,
+          "auction_id": 16,
+          "amount": 200.775421590735,
+          "timestamp": "2025-09-28T19:02:22.4736683+05:30"
+        },
+        {
+          "bidder_id": 96,
+          "auction_id": 16,
+          "amount": 553.0361719338019,
+          "timestamp": "2025-09-28T19:02:22.4736683+05:30"
+        },
+        {
+          "bidder_id": 28,
+          "auction_id": 16,
+          "amount": 1361.0145940592577,
+          "timestamp": "2025-09-28T19:02:22.4736683+05:30"
+        },
+        {
+          "bidder_id": 100,
+          "auction_id": 16,
+          "amount": 816.7379327108938,
+          "timestamp": "2025-09-28T19:02:22.4736683+05:30"
+        },
+        {
+          "bidder_id": 46,
+          "auction_id": 16,
+          "amount": 1565.9149872423275,
+          "timestamp": "2025-09-28T19:02:22.4736683+05:30"
+        },
+        {
+          "bidder_id": 77,
+          "auction_id": 16,
+          "amount": 360.98130734018133,
+          "timestamp": "2025-09-28T19:02:22.4745098+05:30"
+        },
+        {
+          "bidder_id": 70,
+          "auction_id": 16,
+          "amount": 1184.5058766327006,
+          "timestamp": "2025-09-28T19:02:22.4745098+05:30"
+        },
+        {
+          "bidder_id": 49,
+          "auction_id": 16,
+          "amount": 470.8320740658015,
+          "timestamp": "2025-09-28T19:02:22.4745098+05:30"
+        },
+        {
+          "bidder_id": 51,
+          "auction_id": 16,
+          "amount": 427.9911805886894,
+          "timestamp": "2025-09-28T19:02:22.4745098+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 16,
+          "amount": 1103.3329943513015,
+          "timestamp": "2025-09-28T19:02:22.4755904+05:30"
+        },
+        {
+          "bidder_id": 6,
+          "auction_id": 16,
+          "amount": 1205.8234863060911,
+          "timestamp": "2025-09-28T19:02:22.4755904+05:30"
+        },
+        {
+          "bidder_id": 61,
+          "auction_id": 16,
+          "amount": 1368.1676277473014,
+          "timestamp": "2025-09-28T19:02:22.4755904+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 16,
+          "amount": 387.0147102757638,
+          "timestamp": "2025-09-28T19:02:22.4755904+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 16,
+          "amount": 774.1910651466293,
+          "timestamp": "2025-09-28T19:02:22.4755904+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 16,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:22.4761379+05:30"
+        },
+        {
+          "bidder_id": 47,
+          "auction_id": 16,
+          "amount": 1083.7708847376184,
+          "timestamp": "2025-09-28T19:02:22.4761379+05:30"
+        },
+        {
+          "bidder_id": 62,
+          "auction_id": 16,
+          "amount": 278.41273822702584,
+          "timestamp": "2025-09-28T19:02:22.4761379+05:30"
+        },
+        {
+          "bidder_id": 80,
+          "auction_id": 16,
+          "amount": 138.94337841762606,
+          "timestamp": "2025-09-28T19:02:22.4778172+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 16,
+          "amount": 872.2728960081635,
+          "timestamp": "2025-09-28T19:02:22.4778172+05:30"
+        },
+        {
+          "bidder_id": 67,
+          "auction_id": 16,
+          "amount": 1747.182977532576,
+          "timestamp": "2025-09-28T19:02:22.4784381+05:30"
+        },
+        {
+          "bidder_id": 39,
+          "auction_id": 16,
+          "amount": 2005.629490882741,
+          "timestamp": "2025-09-28T19:02:22.4790851+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 16,
+          "amount": 484.8761313641693,
+          "timestamp": "2025-09-28T19:02:22.479711+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 16,
+          "amount": 1970.3877875817698,
+          "timestamp": "2025-09-28T19:02:22.479711+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 16,
+          "amount": 545.2654958655211,
+          "timestamp": "2025-09-28T19:02:22.480295+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 16,
+          "amount": 1468.6173865217636,
+          "timestamp": "2025-09-28T19:02:22.4808928+05:30"
+        },
+        {
+          "bidder_id": 93,
+          "auction_id": 16,
+          "amount": 1530.4336439076073,
+          "timestamp": "2025-09-28T19:02:22.4808928+05:30"
+        },
+        {
+          "bidder_id": 1,
+          "auction_id": 16,
+          "amount": 1871.7651772861384,
+          "timestamp": "2025-09-28T19:02:22.4808928+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 16,
+          "amount": 124.42906323369029,
+          "timestamp": "2025-09-28T19:02:22.4808928+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 16,
+          "amount": 2000.2722549488128,
+          "timestamp": "2025-09-28T19:02:22.4808928+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 16,
+          "amount": 1185.415785976875,
+          "timestamp": "2025-09-28T19:02:22.4815156+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 16,
+          "amount": 268.97124023377665,
+          "timestamp": "2025-09-28T19:02:22.4815156+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 16,
+          "amount": 1614.5303553797035,
+          "timestamp": "2025-09-28T19:02:22.4815156+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 16,
+          "amount": 783.0353301432333,
+          "timestamp": "2025-09-28T19:02:22.4826327+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 17,
+      "item_id": 17,
+      "item_name": "Watercolor",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8122266+05:30",
+      "end_time": "2025-09-28T19:03:20.812688+05:30",
+      "duration": 60000461400,
+      "total_bids": 20,
+      "winner_id": 28,
+      "winning_bid": 3416.8179198059597,
+      "bids": [
+        {
+          "bidder_id": 50,
+          "auction_id": 17,
+          "amount": 458.4028541671442,
+          "timestamp": "2025-09-28T19:02:22.5737331+05:30"
+        },
+        {
+          "bidder_id": 98,
+          "auction_id": 17,
+          "amount": 249.02482122236196,
+          "timestamp": "2025-09-28T19:02:22.5752031+05:30"
+        },
+        {
+          "bidder_id": 28,
+          "auction_id": 17,
+          "amount": 3416.8179198059597,
+          "timestamp": "2025-09-28T19:02:22.5760812+05:30"
+        },
+        {
+          "bidder_id": 100,
+          "auction_id": 17,
+          "amount": 774.44949782492,
+          "timestamp": "2025-09-28T19:02:22.5768375+05:30"
+        },
+        {
+          "bidder_id": 51,
+          "auction_id": 17,
+          "amount": 509.9912559978353,
+          "timestamp": "2025-09-28T19:02:22.5768375+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 17,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:22.5780127+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 17,
+          "amount": 387.0147102757638,
+          "timestamp": "2025-09-28T19:02:22.5780127+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 17,
+          "amount": 2561.5115304063693,
+          "timestamp": "2025-09-28T19:02:22.5780127+05:30"
+        },
+        {
+          "bidder_id": 61,
+          "auction_id": 17,
+          "amount": 3349.64904832467,
+          "timestamp": "2025-09-28T19:02:22.5780127+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 17,
+          "amount": 1783.7994892820486,
+          "timestamp": "2025-09-28T19:02:22.578577+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 17,
+          "amount": 1426.384318008951,
+          "timestamp": "2025-09-28T19:02:22.578577+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 17,
+          "amount": 3193.5489868398486,
+          "timestamp": "2025-09-28T19:02:22.578577+05:30"
+        },
+        {
+          "bidder_id": 47,
+          "auction_id": 17,
+          "amount": 3057.447759529006,
+          "timestamp": "2025-09-28T19:02:22.5791091+05:30"
+        },
+        {
+          "bidder_id": 80,
+          "auction_id": 17,
+          "amount": 153.8213961199912,
+          "timestamp": "2025-09-28T19:02:22.5791091+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 17,
+          "amount": 1833.4397852162176,
+          "timestamp": "2025-09-28T19:02:22.5791091+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 17,
+          "amount": 1783.7994892820486,
+          "timestamp": "2025-09-28T19:02:22.5791091+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 17,
+          "amount": 1655.3989335511612,
+          "timestamp": "2025-09-28T19:02:22.5809331+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 17,
+          "amount": 1213.04158817954,
+          "timestamp": "2025-09-28T19:02:22.5839406+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 17,
+          "amount": 3254.798437714407,
+          "timestamp": "2025-09-28T19:02:22.5839406+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 17,
+          "amount": 274.1056794983628,
+          "timestamp": "2025-09-28T19:02:22.5851607+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 18,
+      "item_id": 18,
+      "item_name": "Antique Toy",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8122266+05:30",
+      "end_time": "2025-09-28T19:03:20.812688+05:30",
+      "duration": 60000461400,
+      "total_bids": 10,
+      "winner_id": 36,
+      "winning_bid": 530.8335595183187,
+      "bids": [
+        {
+          "bidder_id": 57,
+          "auction_id": 18,
+          "amount": 503.93710827473245,
+          "timestamp": "2025-09-28T19:02:22.6752096+05:30"
+        },
+        {
+          "bidder_id": 36,
+          "auction_id": 18,
+          "amount": 530.8335595183187,
+          "timestamp": "2025-09-28T19:02:22.6752096+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 18,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:22.6786207+05:30"
+        },
+        {
+          "bidder_id": 6,
+          "auction_id": 18,
+          "amount": 282.4899649561328,
+          "timestamp": "2025-09-28T19:02:22.6786207+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 18,
+          "amount": 239.1464001120139,
+          "timestamp": "2025-09-28T19:02:22.6786207+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 18,
+          "amount": 239.1464001120139,
+          "timestamp": "2025-09-28T19:02:22.6786207+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 18,
+          "amount": 387.0147102757638,
+          "timestamp": "2025-09-28T19:02:22.6786207+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 18,
+          "amount": 341.02002107785535,
+          "timestamp": "2025-09-28T19:02:22.680032+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 18,
+          "amount": 465.12116181836365,
+          "timestamp": "2025-09-28T19:02:22.6808565+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 18,
+          "amount": 239.1464001120139,
+          "timestamp": "2025-09-28T19:02:22.6808565+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 19,
+      "item_id": 19,
+      "item_name": "Gold Necklace",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.812794+05:30",
+      "end_time": "2025-09-28T19:03:20.813056+05:30",
+      "duration": 60000262000,
+      "total_bids": 20,
+      "winner_id": 86,
+      "winning_bid": 1183.4671055538874,
+      "bids": [
+        {
+          "bidder_id": 58,
+          "auction_id": 19,
+          "amount": 707.65781379178,
+          "timestamp": "2025-09-28T19:02:22.7752567+05:30"
+        },
+        {
+          "bidder_id": 20,
+          "auction_id": 19,
+          "amount": 769.2474306272633,
+          "timestamp": "2025-09-28T19:02:22.7752567+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 19,
+          "amount": 600.3102485373956,
+          "timestamp": "2025-09-28T19:02:22.7789513+05:30"
+        },
+        {
+          "bidder_id": 6,
+          "auction_id": 19,
+          "amount": 352.7222677330115,
+          "timestamp": "2025-09-28T19:02:22.7789513+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 19,
+          "amount": 500.4513023008791,
+          "timestamp": "2025-09-28T19:02:22.7789513+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 19,
+          "amount": 500.4513023008791,
+          "timestamp": "2025-09-28T19:02:22.7789513+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 19,
+          "amount": 500.4513023008791,
+          "timestamp": "2025-09-28T19:02:22.780923+05:30"
+        },
+        {
+          "bidder_id": 86,
+          "auction_id": 19,
+          "amount": 1183.4671055538874,
+          "timestamp": "2025-09-28T19:02:22.7823353+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 19,
+          "amount": 1127.5778525172386,
+          "timestamp": "2025-09-28T19:02:22.7823353+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 19,
+          "amount": 652.9600162670401,
+          "timestamp": "2025-09-28T19:02:22.7823353+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 19,
+          "amount": 453.4029299472689,
+          "timestamp": "2025-09-28T19:02:22.7827074+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 19,
+          "amount": 1081.069696219915,
+          "timestamp": "2025-09-28T19:02:22.783324+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 19,
+          "amount": 1084.8298728238165,
+          "timestamp": "2025-09-28T19:02:22.7850639+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 19,
+          "amount": 131.58797349222013,
+          "timestamp": "2025-09-28T19:02:22.7850639+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 19,
+          "amount": 958.7058030436939,
+          "timestamp": "2025-09-28T19:02:22.7866672+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 19,
+          "amount": 1027.8776399781407,
+          "timestamp": "2025-09-28T19:02:22.7866672+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 19,
+          "amount": 797.9828291440604,
+          "timestamp": "2025-09-28T19:02:22.7866672+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 19,
+          "amount": 652.9600162670401,
+          "timestamp": "2025-09-28T19:02:22.7866672+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 19,
+          "amount": 294.3657990877469,
+          "timestamp": "2025-09-28T19:02:22.7866672+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 19,
+          "amount": 652.9600162670401,
+          "timestamp": "2025-09-28T19:02:22.7866672+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 20,
+      "item_id": 20,
+      "item_name": "Diamond Ring",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.812794+05:30",
+      "end_time": "2025-09-28T19:03:20.813056+05:30",
+      "duration": 60000262000,
+      "total_bids": 14,
+      "winner_id": 58,
+      "winning_bid": 1043.3677408317567,
+      "bids": [
+        {
+          "bidder_id": 50,
+          "auction_id": 20,
+          "amount": 458.4028541671442,
+          "timestamp": "2025-09-28T19:02:22.8756882+05:30"
+        },
+        {
+          "bidder_id": 9,
+          "auction_id": 20,
+          "amount": 703.5833980700328,
+          "timestamp": "2025-09-28T19:02:22.8756882+05:30"
+        },
+        {
+          "bidder_id": 4,
+          "auction_id": 20,
+          "amount": 703.5833980700328,
+          "timestamp": "2025-09-28T19:02:22.8756882+05:30"
+        },
+        {
+          "bidder_id": 76,
+          "auction_id": 20,
+          "amount": 357.79637522882837,
+          "timestamp": "2025-09-28T19:02:22.8756882+05:30"
+        },
+        {
+          "bidder_id": 10,
+          "auction_id": 20,
+          "amount": 629.1013634297143,
+          "timestamp": "2025-09-28T19:02:22.8756882+05:30"
+        },
+        {
+          "bidder_id": 20,
+          "auction_id": 20,
+          "amount": 1031.1428318446908,
+          "timestamp": "2025-09-28T19:02:22.8764332+05:30"
+        },
+        {
+          "bidder_id": 58,
+          "auction_id": 20,
+          "amount": 1043.3677408317567,
+          "timestamp": "2025-09-28T19:02:22.8764332+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 20,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:22.8793655+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 20,
+          "amount": 457.08486312469046,
+          "timestamp": "2025-09-28T19:02:22.8797891+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 20,
+          "amount": 524.4134843604782,
+          "timestamp": "2025-09-28T19:02:22.8803732+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 20,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:22.8803732+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 20,
+          "amount": 737.5380885084076,
+          "timestamp": "2025-09-28T19:02:22.8810693+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 20,
+          "amount": 524.4134843604782,
+          "timestamp": "2025-09-28T19:02:22.8810693+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 20,
+          "amount": 728.6259186111014,
+          "timestamp": "2025-09-28T19:02:22.8810693+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 21,
+      "item_id": 21,
+      "item_name": "Landscape Painting",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8145052+05:30",
+      "end_time": "2025-09-28T19:03:20.8154272+05:30",
+      "duration": 60000922000,
+      "total_bids": 27,
+      "winner_id": 67,
+      "winning_bid": 8036.902397444482,
+      "bids": [
+        {
+          "bidder_id": 59,
+          "auction_id": 21,
+          "amount": 1380.7282776152667,
+          "timestamp": "2025-09-28T19:02:22.9807189+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 21,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:22.9807189+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 21,
+          "amount": 2574.2939709166053,
+          "timestamp": "2025-09-28T19:02:22.9807189+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 21,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:22.9807189+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 21,
+          "amount": 557.8294105952232,
+          "timestamp": "2025-09-28T19:02:22.9827903+05:30"
+        },
+        {
+          "bidder_id": 39,
+          "auction_id": 21,
+          "amount": 7066.488875796576,
+          "timestamp": "2025-09-28T19:02:22.9827903+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 21,
+          "amount": 1774.7546189280295,
+          "timestamp": "2025-09-28T19:02:22.9827903+05:30"
+        },
+        {
+          "bidder_id": 67,
+          "auction_id": 21,
+          "amount": 8036.902397444482,
+          "timestamp": "2025-09-28T19:02:22.9827903+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 21,
+          "amount": 2280.366816633163,
+          "timestamp": "2025-09-28T19:02:22.9827903+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 21,
+          "amount": 872.2728960081635,
+          "timestamp": "2025-09-28T19:02:22.9827903+05:30"
+        },
+        {
+          "bidder_id": 99,
+          "auction_id": 21,
+          "amount": 2054.94390903614,
+          "timestamp": "2025-09-28T19:02:22.9827903+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 21,
+          "amount": 1655.3989335511612,
+          "timestamp": "2025-09-28T19:02:22.9833569+05:30"
+        },
+        {
+          "bidder_id": 86,
+          "auction_id": 21,
+          "amount": 3067.5195882429903,
+          "timestamp": "2025-09-28T19:02:22.9833569+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 21,
+          "amount": 589.5906679292546,
+          "timestamp": "2025-09-28T19:02:22.9833569+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 21,
+          "amount": 7718.618452122199,
+          "timestamp": "2025-09-28T19:02:22.9833569+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 21,
+          "amount": 1490.8916051495828,
+          "timestamp": "2025-09-28T19:02:22.9833569+05:30"
+        },
+        {
+          "bidder_id": 93,
+          "auction_id": 21,
+          "amount": 1236.8729934983776,
+          "timestamp": "2025-09-28T19:02:22.984218+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 21,
+          "amount": 1973.0059229271417,
+          "timestamp": "2025-09-28T19:02:22.984218+05:30"
+        },
+        {
+          "bidder_id": 1,
+          "auction_id": 21,
+          "amount": 4201.843091051768,
+          "timestamp": "2025-09-28T19:02:22.984218+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 21,
+          "amount": 159.57285499500276,
+          "timestamp": "2025-09-28T19:02:22.9860756+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 21,
+          "amount": 6964.113321343552,
+          "timestamp": "2025-09-28T19:02:22.9860756+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 21,
+          "amount": 856.9645604906023,
+          "timestamp": "2025-09-28T19:02:22.9880695+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 21,
+          "amount": 3635.0675784386085,
+          "timestamp": "2025-09-28T19:02:22.9880695+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 21,
+          "amount": 4850.64382493478,
+          "timestamp": "2025-09-28T19:02:22.9880695+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 21,
+          "amount": 1042.8995703722917,
+          "timestamp": "2025-09-28T19:02:22.9880695+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 21,
+          "amount": 254.9210114167529,
+          "timestamp": "2025-09-28T19:02:22.9886886+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 21,
+          "amount": 1213.04158817954,
+          "timestamp": "2025-09-28T19:02:22.9886886+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 22,
+      "item_id": 22,
+      "item_name": "Rare Book",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8116731+05:30",
+      "end_time": "2025-09-28T19:03:20.812688+05:30",
+      "duration": 60001014900,
+      "total_bids": 13,
+      "winner_id": 64,
+      "winning_bid": 196.60551640438564,
+      "bids": [
+        {
+          "bidder_id": 36,
+          "auction_id": 22,
+          "amount": 189.67459925825088,
+          "timestamp": "2025-09-28T19:02:23.0767346+05:30"
+        },
+        {
+          "bidder_id": 64,
+          "auction_id": 22,
+          "amount": 196.60551640438564,
+          "timestamp": "2025-09-28T19:02:23.0767346+05:30"
+        },
+        {
+          "bidder_id": 66,
+          "auction_id": 22,
+          "amount": 179.91677592140834,
+          "timestamp": "2025-09-28T19:02:23.0767346+05:30"
+        },
+        {
+          "bidder_id": 57,
+          "auction_id": 22,
+          "amount": 183.5480727682353,
+          "timestamp": "2025-09-28T19:02:23.0767346+05:30"
+        },
+        {
+          "bidder_id": 69,
+          "auction_id": 22,
+          "amount": 195.74628027313466,
+          "timestamp": "2025-09-28T19:02:23.0767346+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 22,
+          "amount": 100.40068790265111,
+          "timestamp": "2025-09-28T19:02:23.081276+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 22,
+          "amount": 166.24271093219346,
+          "timestamp": "2025-09-28T19:02:23.081276+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 22,
+          "amount": 174.75866760035638,
+          "timestamp": "2025-09-28T19:02:23.0827025+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 22,
+          "amount": 140.06695241051804,
+          "timestamp": "2025-09-28T19:02:23.084596+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 22,
+          "amount": 140.06695241051804,
+          "timestamp": "2025-09-28T19:02:23.0854137+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 22,
+          "amount": 125.55633977971956,
+          "timestamp": "2025-09-28T19:02:23.0860331+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 22,
+          "amount": 125.55633977971956,
+          "timestamp": "2025-09-28T19:02:23.0888269+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 22,
+          "amount": 125.55633977971956,
+          "timestamp": "2025-09-28T19:02:23.0888269+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 23,
+      "item_id": 23,
+      "item_name": "Digital Camera",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8134075+05:30",
+      "end_time": "2025-09-28T19:03:20.8136029+05:30",
+      "duration": 60000195400,
+      "total_bids": 17,
+      "winner_id": 55,
+      "winning_bid": 159.14654903853497,
+      "bids": [
+        {
+          "bidder_id": 15,
+          "auction_id": 23,
+          "amount": 146.32936783069084,
+          "timestamp": "2025-09-28T19:02:23.1793153+05:30"
+        },
+        {
+          "bidder_id": 32,
+          "auction_id": 23,
+          "amount": 145.58976300526166,
+          "timestamp": "2025-09-28T19:02:23.1793153+05:30"
+        },
+        {
+          "bidder_id": 42,
+          "auction_id": 23,
+          "amount": 148.29322728047782,
+          "timestamp": "2025-09-28T19:02:23.1819616+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 23,
+          "amount": 155.10158586135412,
+          "timestamp": "2025-09-28T19:02:23.1819616+05:30"
+        },
+        {
+          "bidder_id": 61,
+          "auction_id": 23,
+          "amount": 155.2838570227625,
+          "timestamp": "2025-09-28T19:02:23.1819616+05:30"
+        },
+        {
+          "bidder_id": 87,
+          "auction_id": 23,
+          "amount": 137.9275009278978,
+          "timestamp": "2025-09-28T19:02:23.1819616+05:30"
+        },
+        {
+          "bidder_id": 63,
+          "auction_id": 23,
+          "amount": 92.28856677946054,
+          "timestamp": "2025-09-28T19:02:23.1819616+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 23,
+          "amount": 97.83280181395119,
+          "timestamp": "2025-09-28T19:02:23.1831028+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 23,
+          "amount": 97.83280181395119,
+          "timestamp": "2025-09-28T19:02:23.1831028+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 23,
+          "amount": 97.83280181395119,
+          "timestamp": "2025-09-28T19:02:23.1837479+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 23,
+          "amount": 159.14654903853497,
+          "timestamp": "2025-09-28T19:02:23.1851109+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 23,
+          "amount": 118.3147142960707,
+          "timestamp": "2025-09-28T19:02:23.1851109+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 23,
+          "amount": 118.3147142960707,
+          "timestamp": "2025-09-28T19:02:23.1857376+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 23,
+          "amount": 72.90851215021463,
+          "timestamp": "2025-09-28T19:02:23.1857376+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 23,
+          "amount": 101.7131786145475,
+          "timestamp": "2025-09-28T19:02:23.1865946+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 23,
+          "amount": 101.7131786145475,
+          "timestamp": "2025-09-28T19:02:23.1895931+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 23,
+          "amount": 101.7131786145475,
+          "timestamp": "2025-09-28T19:02:23.1895931+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 24,
+      "item_id": 24,
+      "item_name": "Van",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8139614+05:30",
+      "end_time": "2025-09-28T19:03:20.814357+05:30",
+      "duration": 60000395600,
+      "total_bids": 12,
+      "winner_id": 27,
+      "winning_bid": 15895.070070878994,
+      "bids": [
+        {
+          "bidder_id": 31,
+          "auction_id": 24,
+          "amount": 139.69562632334103,
+          "timestamp": "2025-09-28T19:02:23.2781338+05:30"
+        },
+        {
+          "bidder_id": 50,
+          "auction_id": 24,
+          "amount": 458.4028541671442,
+          "timestamp": "2025-09-28T19:02:23.2781338+05:30"
+        },
+        {
+          "bidder_id": 73,
+          "auction_id": 24,
+          "amount": 4425.474934933082,
+          "timestamp": "2025-09-28T19:02:23.2781338+05:30"
+        },
+        {
+          "bidder_id": 40,
+          "auction_id": 24,
+          "amount": 15189.136899020785,
+          "timestamp": "2025-09-28T19:02:23.2781338+05:30"
+        },
+        {
+          "bidder_id": 48,
+          "auction_id": 24,
+          "amount": 7586.736634229893,
+          "timestamp": "2025-09-28T19:02:23.2781338+05:30"
+        },
+        {
+          "bidder_id": 57,
+          "auction_id": 24,
+          "amount": 3696.099408693216,
+          "timestamp": "2025-09-28T19:02:23.2781338+05:30"
+        },
+        {
+          "bidder_id": 7,
+          "auction_id": 24,
+          "amount": 1253.4799495043721,
+          "timestamp": "2025-09-28T19:02:23.2781338+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 24,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:23.2853189+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 24,
+          "amount": 872.2728960081635,
+          "timestamp": "2025-09-28T19:02:23.2859241+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 24,
+          "amount": 1655.3989335511612,
+          "timestamp": "2025-09-28T19:02:23.2869675+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 24,
+          "amount": 1213.04158817954,
+          "timestamp": "2025-09-28T19:02:23.289674+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 24,
+          "amount": 15895.070070878994,
+          "timestamp": "2025-09-28T19:02:23.289674+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 25,
+      "item_id": 25,
+      "item_name": "Gold Necklace",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8134075+05:30",
+      "end_time": "2025-09-28T19:03:20.8136029+05:30",
+      "duration": 60000195400,
+      "total_bids": 10,
+      "winner_id": 20,
+      "winning_bid": 1102.0628503220428,
+      "bids": [
+        {
+          "bidder_id": 20,
+          "auction_id": 25,
+          "amount": 1102.0628503220428,
+          "timestamp": "2025-09-28T19:02:23.3787431+05:30"
+        },
+        {
+          "bidder_id": 58,
+          "auction_id": 25,
+          "amount": 937.4386115778724,
+          "timestamp": "2025-09-28T19:02:23.3787431+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 25,
+          "amount": 387.0147102757638,
+          "timestamp": "2025-09-28T19:02:23.3829198+05:30"
+        },
+        {
+          "bidder_id": 6,
+          "auction_id": 25,
+          "amount": 818.2243233609554,
+          "timestamp": "2025-09-28T19:02:23.3829198+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 25,
+          "amount": 809.5017153274758,
+          "timestamp": "2025-09-28T19:02:23.3829198+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 25,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:23.3860053+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 25,
+          "amount": 727.7701966073581,
+          "timestamp": "2025-09-28T19:02:23.3860053+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 25,
+          "amount": 475.8190113635301,
+          "timestamp": "2025-09-28T19:02:23.3873865+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 25,
+          "amount": 475.8190113635301,
+          "timestamp": "2025-09-28T19:02:23.3903071+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 25,
+          "amount": 475.8190113635301,
+          "timestamp": "2025-09-28T19:02:23.3903071+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 26,
+      "item_id": 26,
+      "item_name": "Electric Bike",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8145052+05:30",
+      "end_time": "2025-09-28T19:03:20.8154272+05:30",
+      "duration": 60000922000,
+      "total_bids": 28,
+      "winner_id": 29,
+      "winning_bid": 17656.092742672645,
+      "bids": [
+        {
+          "bidder_id": 57,
+          "auction_id": 26,
+          "amount": 3393.621687256942,
+          "timestamp": "2025-09-28T19:02:23.4788189+05:30"
+        },
+        {
+          "bidder_id": 48,
+          "auction_id": 26,
+          "amount": 7353.1317104570135,
+          "timestamp": "2025-09-28T19:02:23.4788189+05:30"
+        },
+        {
+          "bidder_id": 31,
+          "auction_id": 26,
+          "amount": 145.91515703762013,
+          "timestamp": "2025-09-28T19:02:23.4788189+05:30"
+        },
+        {
+          "bidder_id": 64,
+          "auction_id": 26,
+          "amount": 1698.0660009810338,
+          "timestamp": "2025-09-28T19:02:23.4788189+05:30"
+        },
+        {
+          "bidder_id": 66,
+          "auction_id": 26,
+          "amount": 1780.5165388619748,
+          "timestamp": "2025-09-28T19:02:23.4788189+05:30"
+        },
+        {
+          "bidder_id": 73,
+          "auction_id": 26,
+          "amount": 4263.724393762875,
+          "timestamp": "2025-09-28T19:02:23.4788189+05:30"
+        },
+        {
+          "bidder_id": 40,
+          "auction_id": 26,
+          "amount": 14046.628594186284,
+          "timestamp": "2025-09-28T19:02:23.4788189+05:30"
+        },
+        {
+          "bidder_id": 50,
+          "auction_id": 26,
+          "amount": 458.4028541671442,
+          "timestamp": "2025-09-28T19:02:23.4788189+05:30"
+        },
+        {
+          "bidder_id": 6,
+          "auction_id": 26,
+          "amount": 1411.1175499888482,
+          "timestamp": "2025-09-28T19:02:23.4839254+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 26,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:23.4853449+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 26,
+          "amount": 7287.637404890121,
+          "timestamp": "2025-09-28T19:02:23.4853449+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 26,
+          "amount": 7287.637404890121,
+          "timestamp": "2025-09-28T19:02:23.4853449+05:30"
+        },
+        {
+          "bidder_id": 93,
+          "auction_id": 26,
+          "amount": 1398.0155652316091,
+          "timestamp": "2025-09-28T19:02:23.4862417+05:30"
+        },
+        {
+          "bidder_id": 67,
+          "auction_id": 26,
+          "amount": 8306.359485948764,
+          "timestamp": "2025-09-28T19:02:23.4862417+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 26,
+          "amount": 9412.971020619963,
+          "timestamp": "2025-09-28T19:02:23.4862417+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 26,
+          "amount": 1434.3699167182701,
+          "timestamp": "2025-09-28T19:02:23.4877513+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 26,
+          "amount": 529.08847598441,
+          "timestamp": "2025-09-28T19:02:23.4877513+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 26,
+          "amount": 146.9252620301983,
+          "timestamp": "2025-09-28T19:02:23.4877513+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 26,
+          "amount": 576.5320252877749,
+          "timestamp": "2025-09-28T19:02:23.4877513+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 26,
+          "amount": 1655.3989335511612,
+          "timestamp": "2025-09-28T19:02:23.4877513+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 26,
+          "amount": 17656.092742672645,
+          "timestamp": "2025-09-28T19:02:23.4877513+05:30"
+        },
+        {
+          "bidder_id": 1,
+          "auction_id": 26,
+          "amount": 4963.738942600192,
+          "timestamp": "2025-09-28T19:02:23.4877513+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 26,
+          "amount": 5790.88167062087,
+          "timestamp": "2025-09-28T19:02:23.4905685+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 26,
+          "amount": 12203.546577799303,
+          "timestamp": "2025-09-28T19:02:23.4905685+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 26,
+          "amount": 1220.3819516928988,
+          "timestamp": "2025-09-28T19:02:23.4905685+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 26,
+          "amount": 742.1319772391685,
+          "timestamp": "2025-09-28T19:02:23.4905685+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 26,
+          "amount": 227.73203105810873,
+          "timestamp": "2025-09-28T19:02:23.4905685+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 26,
+          "amount": 1213.04158817954,
+          "timestamp": "2025-09-28T19:02:23.4912823+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 27,
+      "item_id": 27,
+      "item_name": "Digital Art",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8145052+05:30",
+      "end_time": "2025-09-28T19:03:20.8154272+05:30",
+      "duration": 60000922000,
+      "total_bids": 25,
+      "winner_id": 3,
+      "winning_bid": 4610.404290729834,
+      "bids": [
+        {
+          "bidder_id": 76,
+          "auction_id": 27,
+          "amount": 341.0308657734698,
+          "timestamp": "2025-09-28T19:02:23.5793698+05:30"
+        },
+        {
+          "bidder_id": 17,
+          "auction_id": 27,
+          "amount": 378.95937803305685,
+          "timestamp": "2025-09-28T19:02:23.5793698+05:30"
+        },
+        {
+          "bidder_id": 24,
+          "auction_id": 27,
+          "amount": 785.1821428381251,
+          "timestamp": "2025-09-28T19:02:23.5793698+05:30"
+        },
+        {
+          "bidder_id": 92,
+          "auction_id": 27,
+          "amount": 520.0895773125658,
+          "timestamp": "2025-09-28T19:02:23.5793698+05:30"
+        },
+        {
+          "bidder_id": 10,
+          "auction_id": 27,
+          "amount": 2556.299486945633,
+          "timestamp": "2025-09-28T19:02:23.5793698+05:30"
+        },
+        {
+          "bidder_id": 37,
+          "auction_id": 27,
+          "amount": 2485.970746210578,
+          "timestamp": "2025-09-28T19:02:23.5814031+05:30"
+        },
+        {
+          "bidder_id": 84,
+          "auction_id": 27,
+          "amount": 2621.5163539125165,
+          "timestamp": "2025-09-28T19:02:23.5814031+05:30"
+        },
+        {
+          "bidder_id": 71,
+          "auction_id": 27,
+          "amount": 2621.5163539125165,
+          "timestamp": "2025-09-28T19:02:23.5814031+05:30"
+        },
+        {
+          "bidder_id": 28,
+          "auction_id": 27,
+          "amount": 3657.9793302580256,
+          "timestamp": "2025-09-28T19:02:23.5814031+05:30"
+        },
+        {
+          "bidder_id": 54,
+          "auction_id": 27,
+          "amount": 2591.1251595436643,
+          "timestamp": "2025-09-28T19:02:23.5814031+05:30"
+        },
+        {
+          "bidder_id": 98,
+          "auction_id": 27,
+          "amount": 254.35762949168924,
+          "timestamp": "2025-09-28T19:02:23.5814031+05:30"
+        },
+        {
+          "bidder_id": 100,
+          "auction_id": 27,
+          "amount": 960.5615379292935,
+          "timestamp": "2025-09-28T19:02:23.5838283+05:30"
+        },
+        {
+          "bidder_id": 51,
+          "auction_id": 27,
+          "amount": 533.1492021272852,
+          "timestamp": "2025-09-28T19:02:23.5838283+05:30"
+        },
+        {
+          "bidder_id": 61,
+          "auction_id": 27,
+          "amount": 2972.2632353387926,
+          "timestamp": "2025-09-28T19:02:23.5838283+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 27,
+          "amount": 1406.3865529134268,
+          "timestamp": "2025-09-28T19:02:23.5838283+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 27,
+          "amount": 1715.5164432466322,
+          "timestamp": "2025-09-28T19:02:23.5859705+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 27,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:23.5859705+05:30"
+        },
+        {
+          "bidder_id": 80,
+          "auction_id": 27,
+          "amount": 153.64200649134355,
+          "timestamp": "2025-09-28T19:02:23.5859705+05:30"
+        },
+        {
+          "bidder_id": 47,
+          "auction_id": 27,
+          "amount": 3196.281925166309,
+          "timestamp": "2025-09-28T19:02:23.5859705+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 27,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:23.5867076+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 27,
+          "amount": 872.2728960081635,
+          "timestamp": "2025-09-28T19:02:23.5867076+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 27,
+          "amount": 1807.7351432914375,
+          "timestamp": "2025-09-28T19:02:23.5867076+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 27,
+          "amount": 139.80262999398914,
+          "timestamp": "2025-09-28T19:02:23.5886706+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 27,
+          "amount": 4610.404290729834,
+          "timestamp": "2025-09-28T19:02:23.5908364+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 27,
+          "amount": 1303.8265291634518,
+          "timestamp": "2025-09-28T19:02:23.5913594+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 28,
+      "item_id": 28,
+      "item_name": "Vintage Coin",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8150798+05:30",
+      "end_time": "2025-09-28T19:03:20.8154272+05:30",
+      "duration": 60000347400,
+      "total_bids": 10,
+      "winner_id": 64,
+      "winning_bid": 182.98375074412914,
+      "bids": [
+        {
+          "bidder_id": 36,
+          "auction_id": 28,
+          "amount": 170.70868513616085,
+          "timestamp": "2025-09-28T19:02:23.6799056+05:30"
+        },
+        {
+          "bidder_id": 57,
+          "auction_id": 28,
+          "amount": 170.3947061916116,
+          "timestamp": "2025-09-28T19:02:23.6805549+05:30"
+        },
+        {
+          "bidder_id": 66,
+          "auction_id": 28,
+          "amount": 168.60992363527137,
+          "timestamp": "2025-09-28T19:02:23.6817772+05:30"
+        },
+        {
+          "bidder_id": 64,
+          "auction_id": 28,
+          "amount": 182.98375074412914,
+          "timestamp": "2025-09-28T19:02:23.6817772+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 28,
+          "amount": 90.62015967080444,
+          "timestamp": "2025-09-28T19:02:23.6858076+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 28,
+          "amount": 98.57469837858294,
+          "timestamp": "2025-09-28T19:02:23.6858076+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 28,
+          "amount": 131.1795001313736,
+          "timestamp": "2025-09-28T19:02:23.6870592+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 28,
+          "amount": 139.94928190181201,
+          "timestamp": "2025-09-28T19:02:23.6894251+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 28,
+          "amount": 139.94928190181201,
+          "timestamp": "2025-09-28T19:02:23.6917452+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 28,
+          "amount": 139.94928190181201,
+          "timestamp": "2025-09-28T19:02:23.6924747+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 29,
+      "item_id": 29,
+      "item_name": "Hatchback",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8094009+05:30",
+      "end_time": "2025-09-28T19:03:20.8099201+05:30",
+      "duration": 60000519200,
+      "total_bids": 14,
+      "winner_id": 68,
+      "winning_bid": 16330.24138097601,
+      "bids": [
+        {
+          "bidder_id": 7,
+          "auction_id": 29,
+          "amount": 1225.754569303775,
+          "timestamp": "2025-09-28T19:02:23.7799389+05:30"
+        },
+        {
+          "bidder_id": 48,
+          "auction_id": 29,
+          "amount": 7763.1113103020025,
+          "timestamp": "2025-09-28T19:02:23.7815686+05:30"
+        },
+        {
+          "bidder_id": 73,
+          "auction_id": 29,
+          "amount": 4368.062113247904,
+          "timestamp": "2025-09-28T19:02:23.7823665+05:30"
+        },
+        {
+          "bidder_id": 31,
+          "auction_id": 29,
+          "amount": 150.65827161798944,
+          "timestamp": "2025-09-28T19:02:23.7823665+05:30"
+        },
+        {
+          "bidder_id": 40,
+          "auction_id": 29,
+          "amount": 15542.250395579065,
+          "timestamp": "2025-09-28T19:02:23.7833077+05:30"
+        },
+        {
+          "bidder_id": 50,
+          "auction_id": 29,
+          "amount": 458.4028541671442,
+          "timestamp": "2025-09-28T19:02:23.7833077+05:30"
+        },
+        {
+          "bidder_id": 6,
+          "auction_id": 29,
+          "amount": 1411.1175499888482,
+          "timestamp": "2025-09-28T19:02:23.7858213+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 29,
+          "amount": 15645.660446830323,
+          "timestamp": "2025-09-28T19:02:23.7858213+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 29,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:23.7863973+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 29,
+          "amount": 10191.31545050298,
+          "timestamp": "2025-09-28T19:02:23.7863973+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 29,
+          "amount": 872.2728960081635,
+          "timestamp": "2025-09-28T19:02:23.7874709+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 29,
+          "amount": 16330.24138097601,
+          "timestamp": "2025-09-28T19:02:23.7874709+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 29,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:23.7874709+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 29,
+          "amount": 9412.971020619963,
+          "timestamp": "2025-09-28T19:02:23.7882355+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 30,
+      "item_id": 30,
+      "item_name": "Comic Book",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8094009+05:30",
+      "end_time": "2025-09-28T19:03:20.8099201+05:30",
+      "duration": 60000519200,
+      "total_bids": 37,
+      "winner_id": 91,
+      "winning_bid": 502.7662121674796,
+      "bids": [
+        {
+          "bidder_id": 9,
+          "auction_id": 30,
+          "amount": 237.16159952452543,
+          "timestamp": "2025-09-28T19:02:23.8808271+05:30"
+        },
+        {
+          "bidder_id": 76,
+          "auction_id": 30,
+          "amount": 218.00999452432305,
+          "timestamp": "2025-09-28T19:02:23.8808271+05:30"
+        },
+        {
+          "bidder_id": 95,
+          "auction_id": 30,
+          "amount": 235.70020138384058,
+          "timestamp": "2025-09-28T19:02:23.8808271+05:30"
+        },
+        {
+          "bidder_id": 72,
+          "auction_id": 30,
+          "amount": 226.28051844618054,
+          "timestamp": "2025-09-28T19:02:23.8808271+05:30"
+        },
+        {
+          "bidder_id": 21,
+          "auction_id": 30,
+          "amount": 214.58067520922287,
+          "timestamp": "2025-09-28T19:02:23.8808271+05:30"
+        },
+        {
+          "bidder_id": 69,
+          "auction_id": 30,
+          "amount": 331.48300028196184,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 92,
+          "auction_id": 30,
+          "amount": 220.63465225973314,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 57,
+          "auction_id": 30,
+          "amount": 322.31090794926723,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 34,
+          "auction_id": 30,
+          "amount": 132.112706520821,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 89,
+          "auction_id": 30,
+          "amount": 225.71533433190635,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 2,
+          "auction_id": 30,
+          "amount": 221.85027023684248,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 83,
+          "auction_id": 30,
+          "amount": 226.28051844618054,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 79,
+          "auction_id": 30,
+          "amount": 236.24233856727656,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 10,
+          "auction_id": 30,
+          "amount": 224.1342391630825,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 36,
+          "auction_id": 30,
+          "amount": 342.86183742380496,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 17,
+          "auction_id": 30,
+          "amount": 220.6512167457821,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 24,
+          "auction_id": 30,
+          "amount": 220.6512167457821,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 45,
+          "auction_id": 30,
+          "amount": 223.65725225609214,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 18,
+          "auction_id": 30,
+          "amount": 214.58067520922287,
+          "timestamp": "2025-09-28T19:02:23.8817938+05:30"
+        },
+        {
+          "bidder_id": 66,
+          "auction_id": 30,
+          "amount": 305.9462102096305,
+          "timestamp": "2025-09-28T19:02:23.8829807+05:30"
+        },
+        {
+          "bidder_id": 52,
+          "auction_id": 30,
+          "amount": 223.65725225609214,
+          "timestamp": "2025-09-28T19:02:23.8829807+05:30"
+        },
+        {
+          "bidder_id": 37,
+          "auction_id": 30,
+          "amount": 220.6512167457821,
+          "timestamp": "2025-09-28T19:02:23.8829807+05:30"
+        },
+        {
+          "bidder_id": 71,
+          "auction_id": 30,
+          "amount": 215.677537437369,
+          "timestamp": "2025-09-28T19:02:23.8829807+05:30"
+        },
+        {
+          "bidder_id": 84,
+          "auction_id": 30,
+          "amount": 215.677537437369,
+          "timestamp": "2025-09-28T19:02:23.8829807+05:30"
+        },
+        {
+          "bidder_id": 64,
+          "auction_id": 30,
+          "amount": 331.0032310863946,
+          "timestamp": "2025-09-28T19:02:23.8829807+05:30"
+        },
+        {
+          "bidder_id": 54,
+          "auction_id": 30,
+          "amount": 225.35107388171284,
+          "timestamp": "2025-09-28T19:02:23.8835741+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 30,
+          "amount": 200.8676879538802,
+          "timestamp": "2025-09-28T19:02:23.8871926+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 30,
+          "amount": 256.6630959101254,
+          "timestamp": "2025-09-28T19:02:23.8875098+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 30,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:23.8875098+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 30,
+          "amount": 242.2845804292981,
+          "timestamp": "2025-09-28T19:02:23.8889385+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 30,
+          "amount": 502.7662121674796,
+          "timestamp": "2025-09-28T19:02:23.88957+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 30,
+          "amount": 257.37540017691015,
+          "timestamp": "2025-09-28T19:02:23.890362+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 30,
+          "amount": 257.37540017691015,
+          "timestamp": "2025-09-28T19:02:23.8931254+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 30,
+          "amount": 410.91536792264435,
+          "timestamp": "2025-09-28T19:02:23.8931254+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 30,
+          "amount": 397.15107605688047,
+          "timestamp": "2025-09-28T19:02:23.8931254+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 30,
+          "amount": 252.60651961192798,
+          "timestamp": "2025-09-28T19:02:23.8934549+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 30,
+          "amount": 257.37540017691015,
+          "timestamp": "2025-09-28T19:02:23.8934549+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 31,
+      "item_id": 31,
+      "item_name": "Sapphire Brooch",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8099674+05:30",
+      "end_time": "2025-09-28T19:03:20.8104121+05:30",
+      "duration": 60000444700,
+      "total_bids": 12,
+      "winner_id": 3,
+      "winning_bid": 243.6292801138998,
+      "bids": [
+        {
+          "bidder_id": 20,
+          "auction_id": 31,
+          "amount": 202.30170768141386,
+          "timestamp": "2025-09-28T19:02:23.9826066+05:30"
+        },
+        {
+          "bidder_id": 58,
+          "auction_id": 31,
+          "amount": 184.19325647924765,
+          "timestamp": "2025-09-28T19:02:23.9826066+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 31,
+          "amount": 101.94144089672236,
+          "timestamp": "2025-09-28T19:02:23.9885566+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 31,
+          "amount": 104.95047086883139,
+          "timestamp": "2025-09-28T19:02:23.9885566+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 31,
+          "amount": 131.2991175853311,
+          "timestamp": "2025-09-28T19:02:23.9895172+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 31,
+          "amount": 167.77032858294362,
+          "timestamp": "2025-09-28T19:02:23.9903686+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 31,
+          "amount": 167.77032858294362,
+          "timestamp": "2025-09-28T19:02:23.9936457+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 31,
+          "amount": 135.79548568032052,
+          "timestamp": "2025-09-28T19:02:23.9936457+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 31,
+          "amount": 167.77032858294362,
+          "timestamp": "2025-09-28T19:02:23.9936457+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 31,
+          "amount": 243.6292801138998,
+          "timestamp": "2025-09-28T19:02:23.9936457+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 31,
+          "amount": 233.50773304750493,
+          "timestamp": "2025-09-28T19:02:23.9936457+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 31,
+          "amount": 238.925072968832,
+          "timestamp": "2025-09-28T19:02:23.9936457+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 32,
+      "item_id": 32,
+      "item_name": "Smart Watch",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8099674+05:30",
+      "end_time": "2025-09-28T19:03:20.8104121+05:30",
+      "duration": 60000444700,
+      "total_bids": 16,
+      "winner_id": 41,
+      "winning_bid": 143.12497965340623,
+      "bids": [
+        {
+          "bidder_id": 76,
+          "auction_id": 32,
+          "amount": 86.20516558828967,
+          "timestamp": "2025-09-28T19:02:24.0832374+05:30"
+        },
+        {
+          "bidder_id": 98,
+          "auction_id": 32,
+          "amount": 104.38621459158036,
+          "timestamp": "2025-09-28T19:02:24.0841931+05:30"
+        },
+        {
+          "bidder_id": 15,
+          "auction_id": 32,
+          "amount": 112.49438400907498,
+          "timestamp": "2025-09-28T19:02:24.0841931+05:30"
+        },
+        {
+          "bidder_id": 32,
+          "auction_id": 32,
+          "amount": 111.90476691093392,
+          "timestamp": "2025-09-28T19:02:24.0841931+05:30"
+        },
+        {
+          "bidder_id": 50,
+          "auction_id": 32,
+          "amount": 62.67967539806798,
+          "timestamp": "2025-09-28T19:02:24.0841931+05:30"
+        },
+        {
+          "bidder_id": 87,
+          "auction_id": 32,
+          "amount": 118.90978027415798,
+          "timestamp": "2025-09-28T19:02:24.0862773+05:30"
+        },
+        {
+          "bidder_id": 100,
+          "auction_id": 32,
+          "amount": 112.78735759540938,
+          "timestamp": "2025-09-28T19:02:24.0862773+05:30"
+        },
+        {
+          "bidder_id": 42,
+          "auction_id": 32,
+          "amount": 123.36317792783224,
+          "timestamp": "2025-09-28T19:02:24.0862773+05:30"
+        },
+        {
+          "bidder_id": 61,
+          "auction_id": 32,
+          "amount": 121.45584706732329,
+          "timestamp": "2025-09-28T19:02:24.0862773+05:30"
+        },
+        {
+          "bidder_id": 52,
+          "auction_id": 32,
+          "amount": 86.95413692844234,
+          "timestamp": "2025-09-28T19:02:24.0862773+05:30"
+        },
+        {
+          "bidder_id": 63,
+          "auction_id": 32,
+          "amount": 93.78377567042426,
+          "timestamp": "2025-09-28T19:02:24.0887996+05:30"
+        },
+        {
+          "bidder_id": 80,
+          "auction_id": 32,
+          "amount": 139.30700092899596,
+          "timestamp": "2025-09-28T19:02:24.0887996+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 32,
+          "amount": 60.56742765649721,
+          "timestamp": "2025-09-28T19:02:24.0898108+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 32,
+          "amount": 143.12497965340623,
+          "timestamp": "2025-09-28T19:02:24.094075+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 32,
+          "amount": 141.91203490090916,
+          "timestamp": "2025-09-28T19:02:24.094075+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 32,
+          "amount": 138.18183580226184,
+          "timestamp": "2025-09-28T19:02:24.1060113+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 33,
+      "item_id": 33,
+      "item_name": "Sculpture",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8105173+05:30",
+      "end_time": "2025-09-28T19:03:20.8116724+05:30",
+      "duration": 60001155100,
+      "total_bids": 7,
+      "winner_id": 55,
+      "winning_bid": 1840.2363990991848,
+      "bids": [
+        {
+          "bidder_id": 50,
+          "auction_id": 33,
+          "amount": 458.4028541671442,
+          "timestamp": "2025-09-28T19:02:24.1850749+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 33,
+          "amount": 1458.4361870714129,
+          "timestamp": "2025-09-28T19:02:24.1894123+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 33,
+          "amount": 770.8143979801054,
+          "timestamp": "2025-09-28T19:02:24.1894123+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 33,
+          "amount": 1840.2363990991848,
+          "timestamp": "2025-09-28T19:02:24.1894123+05:30"
+        },
+        {
+          "bidder_id": 6,
+          "auction_id": 33,
+          "amount": 1387.9984588893792,
+          "timestamp": "2025-09-28T19:02:24.1894123+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 33,
+          "amount": 770.8143979801054,
+          "timestamp": "2025-09-28T19:02:24.1894123+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 33,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:24.1894123+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 34,
+      "item_id": 34,
+      "item_name": "Vinyl Record",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8105173+05:30",
+      "end_time": "2025-09-28T19:03:20.8116724+05:30",
+      "duration": 60001155100,
+      "total_bids": 10,
+      "winner_id": 3,
+      "winning_bid": 150.27860469431025,
+      "bids": [
+        {
+          "bidder_id": 69,
+          "auction_id": 34,
+          "amount": 123.81972400286408,
+          "timestamp": "2025-09-28T19:02:24.2855438+05:30"
+        },
+        {
+          "bidder_id": 57,
+          "auction_id": 34,
+          "amount": 114.78931917006898,
+          "timestamp": "2025-09-28T19:02:24.2855438+05:30"
+        },
+        {
+          "bidder_id": 36,
+          "auction_id": 34,
+          "amount": 120.44948884869417,
+          "timestamp": "2025-09-28T19:02:24.2855438+05:30"
+        },
+        {
+          "bidder_id": 97,
+          "auction_id": 34,
+          "amount": 77.69665781621423,
+          "timestamp": "2025-09-28T19:02:24.2903463+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 34,
+          "amount": 77.29530276323753,
+          "timestamp": "2025-09-28T19:02:24.2903463+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 34,
+          "amount": 77.29530276323753,
+          "timestamp": "2025-09-28T19:02:24.2903463+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 34,
+          "amount": 77.29530276323753,
+          "timestamp": "2025-09-28T19:02:24.2903463+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 34,
+          "amount": 129.38110729477197,
+          "timestamp": "2025-09-28T19:02:24.2948598+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 34,
+          "amount": 147.6382279248925,
+          "timestamp": "2025-09-28T19:02:24.2948598+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 34,
+          "amount": 150.27860469431025,
+          "timestamp": "2025-09-28T19:02:24.309269+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 35,
+      "item_id": 35,
+      "item_name": "Sedan Car",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8110685+05:30",
+      "end_time": "2025-09-28T19:03:20.8116724+05:30",
+      "duration": 60000603900,
+      "total_bids": 10,
+      "winner_id": 53,
+      "winning_bid": 17677.436335155297,
+      "bids": [
+        {
+          "bidder_id": 48,
+          "auction_id": 35,
+          "amount": 7572.494508259112,
+          "timestamp": "2025-09-28T19:02:24.3851271+05:30"
+        },
+        {
+          "bidder_id": 7,
+          "auction_id": 35,
+          "amount": 1262.9374216302535,
+          "timestamp": "2025-09-28T19:02:24.3851271+05:30"
+        },
+        {
+          "bidder_id": 31,
+          "auction_id": 35,
+          "amount": 148.0756509606326,
+          "timestamp": "2025-09-28T19:02:24.3858761+05:30"
+        },
+        {
+          "bidder_id": 66,
+          "auction_id": 35,
+          "amount": 1797.9398376652314,
+          "timestamp": "2025-09-28T19:02:24.3858761+05:30"
+        },
+        {
+          "bidder_id": 40,
+          "auction_id": 35,
+          "amount": 15160.623242684374,
+          "timestamp": "2025-09-28T19:02:24.3858761+05:30"
+        },
+        {
+          "bidder_id": 57,
+          "auction_id": 35,
+          "amount": 3648.80257971614,
+          "timestamp": "2025-09-28T19:02:24.386506+05:30"
+        },
+        {
+          "bidder_id": 64,
+          "auction_id": 35,
+          "amount": 1714.682477535446,
+          "timestamp": "2025-09-28T19:02:24.3879187+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 35,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:24.3911406+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 35,
+          "amount": 872.2728960081635,
+          "timestamp": "2025-09-28T19:02:24.3911406+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 35,
+          "amount": 17677.436335155297,
+          "timestamp": "2025-09-28T19:02:24.3911406+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 36,
+      "item_id": 36,
+      "item_name": "Ruby Pendant",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.805942+05:30",
+      "end_time": "2025-09-28T19:03:20.806273+05:30",
+      "duration": 60000331000,
+      "total_bids": 21,
+      "winner_id": 86,
+      "winning_bid": 1334.4279173243503,
+      "bids": [
+        {
+          "bidder_id": 50,
+          "auction_id": 36,
+          "amount": 458.4028541671442,
+          "timestamp": "2025-09-28T19:02:24.485949+05:30"
+        },
+        {
+          "bidder_id": 20,
+          "auction_id": 36,
+          "amount": 1169.8922441589918,
+          "timestamp": "2025-09-28T19:02:24.4863698+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 36,
+          "amount": 459.05614746079794,
+          "timestamp": "2025-09-28T19:02:24.491789+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 36,
+          "amount": 786.0487626612587,
+          "timestamp": "2025-09-28T19:02:24.491789+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 36,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:24.491789+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 36,
+          "amount": 706.5725265428105,
+          "timestamp": "2025-09-28T19:02:24.491789+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 36,
+          "amount": 706.5725265428105,
+          "timestamp": "2025-09-28T19:02:24.491789+05:30"
+        },
+        {
+          "bidder_id": 86,
+          "auction_id": 36,
+          "amount": 1334.4279173243503,
+          "timestamp": "2025-09-28T19:02:24.4948555+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 36,
+          "amount": 481.5245781386021,
+          "timestamp": "2025-09-28T19:02:24.4948555+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 36,
+          "amount": 1139.1729347057462,
+          "timestamp": "2025-09-28T19:02:24.4948555+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 36,
+          "amount": 515.8259671735005,
+          "timestamp": "2025-09-28T19:02:24.4948555+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 36,
+          "amount": 1139.1729347057462,
+          "timestamp": "2025-09-28T19:02:24.4948555+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 36,
+          "amount": 1294.8379063807831,
+          "timestamp": "2025-09-28T19:02:24.4948555+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 36,
+          "amount": 832.0545829444591,
+          "timestamp": "2025-09-28T19:02:24.4954865+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 36,
+          "amount": 275.1219263417865,
+          "timestamp": "2025-09-28T19:02:24.4954865+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 36,
+          "amount": 746.2639527158885,
+          "timestamp": "2025-09-28T19:02:24.4974286+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 36,
+          "amount": 746.2639527158885,
+          "timestamp": "2025-09-28T19:02:24.5045864+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 36,
+          "amount": 746.2639527158885,
+          "timestamp": "2025-09-28T19:02:24.5061573+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 36,
+          "amount": 152.12973795793837,
+          "timestamp": "2025-09-28T19:02:24.5061573+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 36,
+          "amount": 1127.974752245759,
+          "timestamp": "2025-09-28T19:02:24.5130597+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 36,
+          "amount": 1143.9622744573724,
+          "timestamp": "2025-09-28T19:02:24.5185506+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 37,
+      "item_id": 37,
+      "item_name": "Vinyl Record",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8110685+05:30",
+      "end_time": "2025-09-28T19:03:20.8111239+05:30",
+      "duration": 60000055400,
+      "total_bids": 47,
+      "winner_id": 3,
+      "winning_bid": 322.40573368655595,
+      "bids": [
+        {
+          "bidder_id": 76,
+          "auction_id": 37,
+          "amount": 135.16135717719996,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 94,
+          "auction_id": 37,
+          "amount": 147.90949356010776,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 9,
+          "auction_id": 37,
+          "amount": 152.53746531126757,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 72,
+          "auction_id": 37,
+          "amount": 130.52129527425646,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 66,
+          "auction_id": 37,
+          "amount": 186.7557288276095,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 21,
+          "auction_id": 37,
+          "amount": 133.5312103230193,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 4,
+          "auction_id": 37,
+          "amount": 148.82656812181494,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 89,
+          "auction_id": 37,
+          "amount": 133.521186014506,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 10,
+          "auction_id": 37,
+          "amount": 132.2495504825693,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 95,
+          "auction_id": 37,
+          "amount": 150.11836453822195,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 38,
+          "auction_id": 37,
+          "amount": 149.98270378965444,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 13,
+          "auction_id": 37,
+          "amount": 145.92255633718793,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 83,
+          "auction_id": 37,
+          "amount": 130.52129527425646,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 2,
+          "auction_id": 37,
+          "amount": 140.97604674078343,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 79,
+          "auction_id": 37,
+          "amount": 150.30726252166343,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 34,
+          "auction_id": 37,
+          "amount": 132.54215591853142,
+          "timestamp": "2025-09-28T19:02:24.5868073+05:30"
+        },
+        {
+          "bidder_id": 57,
+          "auction_id": 37,
+          "amount": 199.88146460465452,
+          "timestamp": "2025-09-28T19:02:24.5874723+05:30"
+        },
+        {
+          "bidder_id": 36,
+          "auction_id": 37,
+          "amount": 211.55140402275765,
+          "timestamp": "2025-09-28T19:02:24.5874723+05:30"
+        },
+        {
+          "bidder_id": 52,
+          "auction_id": 37,
+          "amount": 131.18276510442294,
+          "timestamp": "2025-09-28T19:02:24.5881345+05:30"
+        },
+        {
+          "bidder_id": 64,
+          "auction_id": 37,
+          "amount": 200.87380956839806,
+          "timestamp": "2025-09-28T19:02:24.5889022+05:30"
+        },
+        {
+          "bidder_id": 18,
+          "auction_id": 37,
+          "amount": 133.5312103230193,
+          "timestamp": "2025-09-28T19:02:24.5889022+05:30"
+        },
+        {
+          "bidder_id": 37,
+          "auction_id": 37,
+          "amount": 135.63902647660152,
+          "timestamp": "2025-09-28T19:02:24.5889022+05:30"
+        },
+        {
+          "bidder_id": 45,
+          "auction_id": 37,
+          "amount": 136.37541676321834,
+          "timestamp": "2025-09-28T19:02:24.5889022+05:30"
+        },
+        {
+          "bidder_id": 84,
+          "auction_id": 37,
+          "amount": 131.93282530087905,
+          "timestamp": "2025-09-28T19:02:24.5889022+05:30"
+        },
+        {
+          "bidder_id": 71,
+          "auction_id": 37,
+          "amount": 131.93282530087905,
+          "timestamp": "2025-09-28T19:02:24.5889022+05:30"
+        },
+        {
+          "bidder_id": 92,
+          "auction_id": 37,
+          "amount": 134.16569862871395,
+          "timestamp": "2025-09-28T19:02:24.5889022+05:30"
+        },
+        {
+          "bidder_id": 24,
+          "auction_id": 37,
+          "amount": 135.63902647660152,
+          "timestamp": "2025-09-28T19:02:24.5889022+05:30"
+        },
+        {
+          "bidder_id": 54,
+          "auction_id": 37,
+          "amount": 131.18276510442294,
+          "timestamp": "2025-09-28T19:02:24.5889022+05:30"
+        },
+        {
+          "bidder_id": 17,
+          "auction_id": 37,
+          "amount": 135.63902647660152,
+          "timestamp": "2025-09-28T19:02:24.5889022+05:30"
+        },
+        {
+          "bidder_id": 99,
+          "auction_id": 37,
+          "amount": 256.02856326404566,
+          "timestamp": "2025-09-28T19:02:24.5921394+05:30"
+        },
+        {
+          "bidder_id": 67,
+          "auction_id": 37,
+          "amount": 280.4722097492189,
+          "timestamp": "2025-09-28T19:02:24.5921394+05:30"
+        },
+        {
+          "bidder_id": 93,
+          "auction_id": 37,
+          "amount": 240.63102696219855,
+          "timestamp": "2025-09-28T19:02:24.5921394+05:30"
+        },
+        {
+          "bidder_id": 39,
+          "auction_id": 37,
+          "amount": 281.3566283975776,
+          "timestamp": "2025-09-28T19:02:24.5921394+05:30"
+        },
+        {
+          "bidder_id": 44,
+          "auction_id": 37,
+          "amount": 83.6319265714548,
+          "timestamp": "2025-09-28T19:02:24.5927253+05:30"
+        },
+        {
+          "bidder_id": 1,
+          "auction_id": 37,
+          "amount": 254.24572383848664,
+          "timestamp": "2025-09-28T19:02:24.595601+05:30"
+        },
+        {
+          "bidder_id": 86,
+          "auction_id": 37,
+          "amount": 240.63102696219855,
+          "timestamp": "2025-09-28T19:02:24.595601+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 37,
+          "amount": 267.0769147592141,
+          "timestamp": "2025-09-28T19:02:24.5976582+05:30"
+        },
+        {
+          "bidder_id": 75,
+          "auction_id": 37,
+          "amount": 275.14589886794755,
+          "timestamp": "2025-09-28T19:02:24.5981541+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 37,
+          "amount": 261.2547678350783,
+          "timestamp": "2025-09-28T19:02:24.5981541+05:30"
+        },
+        {
+          "bidder_id": 29,
+          "auction_id": 37,
+          "amount": 261.2547678350783,
+          "timestamp": "2025-09-28T19:02:24.5981541+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 37,
+          "amount": 298.6129563666701,
+          "timestamp": "2025-09-28T19:02:24.5981541+05:30"
+        },
+        {
+          "bidder_id": 88,
+          "auction_id": 37,
+          "amount": 281.3630204179608,
+          "timestamp": "2025-09-28T19:02:24.5981541+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 37,
+          "amount": 255.5558116011888,
+          "timestamp": "2025-09-28T19:02:24.5981541+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 37,
+          "amount": 159.64048518986388,
+          "timestamp": "2025-09-28T19:02:24.6074091+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 37,
+          "amount": 322.40573368655595,
+          "timestamp": "2025-09-28T19:02:24.6137856+05:30"
+        },
+        {
+          "bidder_id": 30,
+          "auction_id": 37,
+          "amount": 247.04146712143103,
+          "timestamp": "2025-09-28T19:02:24.6137856+05:30"
+        },
+        {
+          "bidder_id": 82,
+          "auction_id": 37,
+          "amount": 310.44849705767797,
+          "timestamp": "2025-09-28T19:02:24.6201814+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 38,
+      "item_id": 38,
+      "item_name": "Sedan Car",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8110685+05:30",
+      "end_time": "2025-09-28T19:03:20.8111239+05:30",
+      "duration": 60000055400,
+      "total_bids": 17,
+      "winner_id": 40,
+      "winning_bid": 15350.317893010126,
+      "bids": [
+        {
+          "bidder_id": 98,
+          "auction_id": 38,
+          "amount": 226.04664827890062,
+          "timestamp": "2025-09-28T19:02:24.6873157+05:30"
+        },
+        {
+          "bidder_id": 31,
+          "auction_id": 38,
+          "amount": 146.88401734301408,
+          "timestamp": "2025-09-28T19:02:24.6873157+05:30"
+        },
+        {
+          "bidder_id": 7,
+          "auction_id": 38,
+          "amount": 1310.9793099158883,
+          "timestamp": "2025-09-28T19:02:24.6873157+05:30"
+        },
+        {
+          "bidder_id": 40,
+          "auction_id": 38,
+          "amount": 15350.317893010126,
+          "timestamp": "2025-09-28T19:02:24.6873157+05:30"
+        },
+        {
+          "bidder_id": 73,
+          "auction_id": 38,
+          "amount": 4479.311861985498,
+          "timestamp": "2025-09-28T19:02:24.6873157+05:30"
+        },
+        {
+          "bidder_id": 48,
+          "auction_id": 38,
+          "amount": 7667.244023159896,
+          "timestamp": "2025-09-28T19:02:24.6873157+05:30"
+        },
+        {
+          "bidder_id": 61,
+          "auction_id": 38,
+          "amount": 3852.592334387494,
+          "timestamp": "2025-09-28T19:02:24.6885172+05:30"
+        },
+        {
+          "bidder_id": 100,
+          "auction_id": 38,
+          "amount": 739.0355028478741,
+          "timestamp": "2025-09-28T19:02:24.6888498+05:30"
+        },
+        {
+          "bidder_id": 66,
+          "auction_id": 38,
+          "amount": 1780.303889604171,
+          "timestamp": "2025-09-28T19:02:24.6888498+05:30"
+        },
+        {
+          "bidder_id": 51,
+          "auction_id": 38,
+          "amount": 448.65385339253993,
+          "timestamp": "2025-09-28T19:02:24.6893625+05:30"
+        },
+        {
+          "bidder_id": 80,
+          "auction_id": 38,
+          "amount": 140.4621262114935,
+          "timestamp": "2025-09-28T19:02:24.6922698+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 38,
+          "amount": 872.2728960081635,
+          "timestamp": "2025-09-28T19:02:24.6922698+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 38,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:24.6922698+05:30"
+        },
+        {
+          "bidder_id": 64,
+          "auction_id": 38,
+          "amount": 1697.8631988913426,
+          "timestamp": "2025-09-28T19:02:24.6922698+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 38,
+          "amount": 15030.12537052799,
+          "timestamp": "2025-09-28T19:02:24.6932585+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 38,
+          "amount": 10191.31545050298,
+          "timestamp": "2025-09-28T19:02:24.6932585+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 38,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:24.6932585+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 39,
+      "item_id": 39,
+      "item_name": "Portrait",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.8116731+05:30",
+      "end_time": "2025-09-28T19:03:20.812688+05:30",
+      "duration": 60001014900,
+      "total_bids": 15,
+      "winner_id": 22,
+      "winning_bid": 26.22741754540737,
+      "bids": [
+        {
+          "bidder_id": 6,
+          "auction_id": 39,
+          "amount": 13.234630036092565,
+          "timestamp": "2025-09-28T19:02:24.792631+05:30"
+        },
+        {
+          "bidder_id": 55,
+          "auction_id": 39,
+          "amount": 16.23886928749735,
+          "timestamp": "2025-09-28T19:02:24.792631+05:30"
+        },
+        {
+          "bidder_id": 59,
+          "auction_id": 39,
+          "amount": 15.766401802278049,
+          "timestamp": "2025-09-28T19:02:24.792631+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 39,
+          "amount": 12.684685106366512,
+          "timestamp": "2025-09-28T19:02:24.7937077+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 39,
+          "amount": 12.684685106366512,
+          "timestamp": "2025-09-28T19:02:24.7937077+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 39,
+          "amount": 12.684685106366512,
+          "timestamp": "2025-09-28T19:02:24.7937077+05:30"
+        },
+        {
+          "bidder_id": 16,
+          "auction_id": 39,
+          "amount": 15.023817135131823,
+          "timestamp": "2025-09-28T19:02:24.8001844+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 39,
+          "amount": 20.208082099913085,
+          "timestamp": "2025-09-28T19:02:24.8036627+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 39,
+          "amount": 23.997626129935075,
+          "timestamp": "2025-09-28T19:02:24.8036627+05:30"
+        },
+        {
+          "bidder_id": 91,
+          "auction_id": 39,
+          "amount": 23.29246793186797,
+          "timestamp": "2025-09-28T19:02:24.8036627+05:30"
+        },
+        {
+          "bidder_id": 22,
+          "auction_id": 39,
+          "amount": 26.22741754540737,
+          "timestamp": "2025-09-28T19:02:24.8036627+05:30"
+        },
+        {
+          "bidder_id": 27,
+          "auction_id": 39,
+          "amount": 15.023817135131823,
+          "timestamp": "2025-09-28T19:02:24.8060365+05:30"
+        },
+        {
+          "bidder_id": 33,
+          "auction_id": 39,
+          "amount": 20.303327901911725,
+          "timestamp": "2025-09-28T19:02:24.8094617+05:30"
+        },
+        {
+          "bidder_id": 19,
+          "auction_id": 39,
+          "amount": 15.023817135131823,
+          "timestamp": "2025-09-28T19:02:24.8094617+05:30"
+        },
+        {
+          "bidder_id": 3,
+          "auction_id": 39,
+          "amount": 21.99882084078894,
+          "timestamp": "2025-09-28T19:02:24.8155639+05:30"
+        }
+      ]
+    },
+    {
+      "auction_id": 40,
+      "item_id": 40,
+      "item_name": "Electric Bike",
+      "status": "COMPLETED",
+      "start_time": "2025-09-28T19:02:20.805942+05:30",
+      "end_time": "2025-09-28T19:03:20.806273+05:30",
+      "duration": 60000331000,
+      "total_bids": 17,
+      "winner_id": 40,
+      "winning_bid": 15844.485403017648,
+      "bids": [
+        {
+          "bidder_id": 61,
+          "auction_id": 40,
+          "amount": 3329.165303006744,
+          "timestamp": "2025-09-28T19:02:24.8891678+05:30"
+        },
+        {
+          "bidder_id": 48,
+          "auction_id": 40,
+          "amount": 7914.072975755743,
+          "timestamp": "2025-09-28T19:02:24.8891678+05:30"
+        },
+        {
+          "bidder_id": 7,
+          "auction_id": 40,
+          "amount": 1224.657490263879,
+          "timestamp": "2025-09-28T19:02:24.8891678+05:30"
+        },
+        {
+          "bidder_id": 40,
+          "auction_id": 40,
+          "amount": 15844.485403017648,
+          "timestamp": "2025-09-28T19:02:24.8891678+05:30"
+        },
+        {
+          "bidder_id": 98,
+          "auction_id": 40,
+          "amount": 175.69076692771105,
+          "timestamp": "2025-09-28T19:02:24.8891678+05:30"
+        },
+        {
+          "bidder_id": 31,
+          "auction_id": 40,
+          "amount": 139.4336564078459,
+          "timestamp": "2025-09-28T19:02:24.8891678+05:30"
+        },
+        {
+          "bidder_id": 50,
+          "auction_id": 40,
+          "amount": 458.4028541671442,
+          "timestamp": "2025-09-28T19:02:24.8891678+05:30"
+        },
+        {
+          "bidder_id": 57,
+          "auction_id": 40,
+          "amount": 3652.49449871284,
+          "timestamp": "2025-09-28T19:02:24.8927164+05:30"
+        },
+        {
+          "bidder_id": 23,
+          "auction_id": 40,
+          "amount": 151.90833511130683,
+          "timestamp": "2025-09-28T19:02:24.8927164+05:30"
+        },
+        {
+          "bidder_id": 11,
+          "auction_id": 40,
+          "amount": 872.2728960081635,
+          "timestamp": "2025-09-28T19:02:24.8927164+05:30"
+        },
+        {
+          "bidder_id": 68,
+          "auction_id": 40,
+          "amount": 7179.431649648732,
+          "timestamp": "2025-09-28T19:02:24.8940674+05:30"
+        },
+        {
+          "bidder_id": 6,
+          "auction_id": 40,
+          "amount": 1411.1175499888482,
+          "timestamp": "2025-09-28T19:02:24.8940674+05:30"
+        },
+        {
+          "bidder_id": 53,
+          "auction_id": 40,
+          "amount": 8382.96390378267,
+          "timestamp": "2025-09-28T19:02:24.8940674+05:30"
+        },
+        {
+          "bidder_id": 74,
+          "auction_id": 40,
+          "amount": 7179.431649648732,
+          "timestamp": "2025-09-28T19:02:24.8940674+05:30"
+        },
+        {
+          "bidder_id": 81,
+          "auction_id": 40,
+          "amount": 506.87485438396726,
+          "timestamp": "2025-09-28T19:02:24.8946962+05:30"
+        },
+        {
+          "bidder_id": 41,
+          "auction_id": 40,
+          "amount": 654.7397035833703,
+          "timestamp": "2025-09-28T19:02:24.9050068+05:30"
+        },
+        {
+          "bidder_id": 43,
+          "auction_id": 40,
+          "amount": 241.8884694617681,
+          "timestamp": "2025-09-28T19:02:24.9050068+05:30"
+        }
+      ]
+    }
+  ],
+  "resource_metrics": {
+    "max_cpu_percent": 80,
+    "max_memory_mb": 1024,
+    "avg_cpu_usage": 100,
+    "max_cpu_usage": 100,
+    "avg_memory_usage": 1.1666743596394857,
+    "peak_memory_usage": 1.23193359375,
+    "sample_count": 600,
+    "monitor_duration": 59900220800,
+    "start_mem_stats": {
+      "Alloc": 146208,
+      "TotalAlloc": 146208,
+      "Sys": 6574080,
+      "Lookups": 0,
+      "Mallocs": 293,
+      "Frees": 15,
+      "HeapAlloc": 146208,
+      "HeapSys": 4096000,
+      "HeapIdle": 3571712,
+      "HeapInuse": 524288,
+      "HeapReleased": 3571712,
+      "HeapObjects": 278,
+      "StackInuse": 98304,
+      "StackSys": 98304,
+      "MSpanInuse": 23840,
+      "MSpanSys": 32640,
+      "MCacheInuse": 7056,
+      "MCacheSys": 15288,
+      "BuckHashSys": 5008,
+      "GCSys": 1551880,
+      "OtherSys": 774960,
+      "NextGC": 4194304,
+      "LastGC": 0,
+      "PauseTotalNs": 0,
+      "PauseNs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "PauseEnd": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "NumGC": 0,
+      "NumForcedGC": 0,
+      "GCCPUFraction": 0,
+      "EnableGC": true,
+      "DebugGC": false,
+      "BySize": [
+        {
+          "Size": 0,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 8,
+          "Mallocs": 14,
+          "Frees": 0
+        },
+        {
+          "Size": 16,
+          "Mallocs": 50,
+          "Frees": 0
+        },
+        {
+          "Size": 24,
+          "Mallocs": 16,
+          "Frees": 0
+        },
+        {
+          "Size": 32,
+          "Mallocs": 54,
+          "Frees": 0
+        },
+        {
+          "Size": 48,
+          "Mallocs": 36,
+          "Frees": 0
+        },
+        {
+          "Size": 64,
+          "Mallocs": 13,
+          "Frees": 0
+        },
+        {
+          "Size": 80,
+          "Mallocs": 5,
+          "Frees": 0
+        },
+        {
+          "Size": 96,
+          "Mallocs": 3,
+          "Frees": 0
+        },
+        {
+          "Size": 112,
+          "Mallocs": 7,
+          "Frees": 0
+        },
+        {
+          "Size": 128,
+          "Mallocs": 4,
+          "Frees": 0
+        },
+        {
+          "Size": 144,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 160,
+          "Mallocs": 2,
+          "Frees": 0
+        },
+        {
+          "Size": 176,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 192,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 208,
+          "Mallocs": 10,
+          "Frees": 0
+        },
+        {
+          "Size": 224,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 240,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 256,
+          "Mallocs": 6,
+          "Frees": 0
+        },
+        {
+          "Size": 288,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 320,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 352,
+          "Mallocs": 5,
+          "Frees": 0
+        },
+        {
+          "Size": 384,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 416,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 448,
+          "Mallocs": 14,
+          "Frees": 0
+        },
+        {
+          "Size": 480,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 512,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 576,
+          "Mallocs": 3,
+          "Frees": 0
+        },
+        {
+          "Size": 640,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 704,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 768,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 896,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 1024,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 1152,
+          "Mallocs": 12,
+          "Frees": 0
+        },
+        {
+          "Size": 1280,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 1408,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 1536,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 1792,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 2048,
+          "Mallocs": 6,
+          "Frees": 0
+        },
+        {
+          "Size": 2304,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 2688,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 3072,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 3200,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 3456,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 4096,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 4864,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 5376,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 6144,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 6528,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 6784,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 6912,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 8192,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 9472,
+          "Mallocs": 6,
+          "Frees": 0
+        },
+        {
+          "Size": 9728,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 10240,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 10880,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 12288,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 13568,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 14336,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 16384,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 18432,
+          "Mallocs": 0,
+          "Frees": 0
+        }
+      ]
+    },
+    "end_mem_stats": {
+      "Alloc": 1329680,
+      "TotalAlloc": 1329680,
+      "Sys": 11554816,
+      "Lookups": 0,
+      "Mallocs": 8343,
+      "Frees": 1017,
+      "HeapAlloc": 1329680,
+      "HeapSys": 6782976,
+      "HeapIdle": 4489216,
+      "HeapInuse": 2293760,
+      "HeapReleased": 4489216,
+      "HeapObjects": 7326,
+      "StackInuse": 1605632,
+      "StackSys": 1605632,
+      "MSpanInuse": 85280,
+      "MSpanSys": 97920,
+      "MCacheInuse": 7056,
+      "MCacheSys": 15288,
+      "BuckHashSys": 5008,
+      "GCSys": 1772064,
+      "OtherSys": 1275928,
+      "NextGC": 4194304,
+      "LastGC": 0,
+      "PauseTotalNs": 0,
+      "PauseNs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "PauseEnd": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "NumGC": 0,
+      "NumForcedGC": 0,
+      "GCCPUFraction": 0,
+      "EnableGC": true,
+      "DebugGC": false,
+      "BySize": [
+        {
+          "Size": 0,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 8,
+          "Mallocs": 56,
+          "Frees": 0
+        },
+        {
+          "Size": 16,
+          "Mallocs": 2506,
+          "Frees": 0
+        },
+        {
+          "Size": 24,
+          "Mallocs": 296,
+          "Frees": 0
+        },
+        {
+          "Size": 32,
+          "Mallocs": 238,
+          "Frees": 0
+        },
+        {
+          "Size": 48,
+          "Mallocs": 1093,
+          "Frees": 0
+        },
+        {
+          "Size": 64,
+          "Mallocs": 76,
+          "Frees": 0
+        },
+        {
+          "Size": 80,
+          "Mallocs": 132,
+          "Frees": 0
+        },
+        {
+          "Size": 96,
+          "Mallocs": 1239,
+          "Frees": 0
+        },
+        {
+          "Size": 112,
+          "Mallocs": 775,
+          "Frees": 0
+        },
+        {
+          "Size": 128,
+          "Mallocs": 187,
+          "Frees": 0
+        },
+        {
+          "Size": 144,
+          "Mallocs": 54,
+          "Frees": 0
+        },
+        {
+          "Size": 160,
+          "Mallocs": 50,
+          "Frees": 0
+        },
+        {
+          "Size": 176,
+          "Mallocs": 6,
+          "Frees": 0
+        },
+        {
+          "Size": 192,
+          "Mallocs": 5,
+          "Frees": 0
+        },
+        {
+          "Size": 208,
+          "Mallocs": 93,
+          "Frees": 0
+        },
+        {
+          "Size": 224,
+          "Mallocs": 10,
+          "Frees": 0
+        },
+        {
+          "Size": 240,
+          "Mallocs": 4,
+          "Frees": 0
+        },
+        {
+          "Size": 256,
+          "Mallocs": 46,
+          "Frees": 0
+        },
+        {
+          "Size": 288,
+          "Mallocs": 6,
+          "Frees": 0
+        },
+        {
+          "Size": 320,
+          "Mallocs": 5,
+          "Frees": 0
+        },
+        {
+          "Size": 352,
+          "Mallocs": 8,
+          "Frees": 0
+        },
+        {
+          "Size": 384,
+          "Mallocs": 4,
+          "Frees": 0
+        },
+        {
+          "Size": 416,
+          "Mallocs": 4,
+          "Frees": 0
+        },
+        {
+          "Size": 448,
+          "Mallocs": 198,
+          "Frees": 0
+        },
+        {
+          "Size": 480,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 512,
+          "Mallocs": 18,
+          "Frees": 0
+        },
+        {
+          "Size": 576,
+          "Mallocs": 3,
+          "Frees": 0
+        },
+        {
+          "Size": 640,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 704,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 768,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 896,
+          "Mallocs": 43,
+          "Frees": 0
+        },
+        {
+          "Size": 1024,
+          "Mallocs": 3,
+          "Frees": 0
+        },
+        {
+          "Size": 1152,
+          "Mallocs": 27,
+          "Frees": 0
+        },
+        {
+          "Size": 1280,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 1408,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 1536,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 1792,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 2048,
+          "Mallocs": 11,
+          "Frees": 0
+        },
+        {
+          "Size": 2304,
+          "Mallocs": 6,
+          "Frees": 0
+        },
+        {
+          "Size": 2688,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 3072,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 3200,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 3456,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 4096,
+          "Mallocs": 3,
+          "Frees": 0
+        },
+        {
+          "Size": 4864,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 5376,
+          "Mallocs": 103,
+          "Frees": 0
+        },
+        {
+          "Size": 6144,
+          "Mallocs": 2,
+          "Frees": 0
+        },
+        {
+          "Size": 6528,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 6784,
+          "Mallocs": 2,
+          "Frees": 0
+        },
+        {
+          "Size": 6912,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 8192,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 9472,
+          "Mallocs": 6,
+          "Frees": 0
+        },
+        {
+          "Size": 9728,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 10240,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 10880,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 12288,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 13568,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 14336,
+          "Mallocs": 0,
+          "Frees": 0
+        },
+        {
+          "Size": 16384,
+          "Mallocs": 1,
+          "Frees": 0
+        },
+        {
+          "Size": 18432,
+          "Mallocs": 0,
+          "Frees": 0
+        }
+      ]
+    },
+    "num_goroutines": 1,
+    "num_cpu": 6,
+    "go_version": "go1.24.5"
+  },
+  "simulation_info": {
+    "completed_auctions": 40,
+    "end_time": "2025-09-28T19:03:20.8154272+05:30",
+    "start_time": "2025-09-28T19:02:20.8053869+05:30",
+    "timestamp": "20250928_190220",
+    "total_auctions": 40,
+    "total_bidders": 100,
+    "total_duration": 60010040300
+  },
+  "summary_statistics": {
+    "total_bids": 816,
+    "auctions_with_bids": 40,
+    "auctions_without_bids": 0,
+    "average_winning_bid": 3529.2979746411593,
+    "highest_winning_bid": 17677.436335155297,
+    "lowest_winning_bid": 23.682856748923665,
+    "total_revenue": 141171.91898564636
+  },
+  "timing_metrics": {
+    "start_time": "2025-09-28T19:02:20.7927397+05:30",
+    "end_time": "2025-09-28T19:03:20.8258126+05:30",
+    "first_auction_start": "2025-09-28T19:02:20.8041738+05:30",
+    "last_auction_end": "2025-09-28T19:03:20.8251672+05:30",
+    "total_duration": 60033072900,
+    "auction_phase_duration": 60020993400,
+    "checkpoints": {
+      "first_auction_start": "2025-09-28T19:02:20.8041738+05:30",
+      "last_auction_end": "2025-09-28T19:03:20.8251672+05:30",
+      "simulation_end": "2025-09-28T19:03:20.8258126+05:30",
+      "simulation_start": "2025-09-28T19:02:20.7927397+05:30"
+    },
+    "durations": {
+      "auction_phase": 60020993400,
+      "total_simulation": 60033072900
+    }
+  }
+}

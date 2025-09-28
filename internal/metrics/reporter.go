@@ -5,6 +5,7 @@ import (
 	"auction-simulator/internal/bidder"
 	"encoding/json"
 	"fmt"
+	"math"
 	"os"
 	"path/filepath"
 	"sort"
@@ -169,9 +170,33 @@ func (r *Reporter) generateBidderAnalysis(bidders []*bidder.Bidder, results []au
 			}
 		}
 
+		// Calculate averages with NaN protection
 		avgBidAmount := 0.0
 		if bidsPlaced > 0 {
 			avgBidAmount = totalBidAmount / float64(bidsPlaced)
+		}
+
+		// Calculate success rate with NaN protection
+		successRate := 0.0
+		if bidsPlaced > 0 {
+			successRate = (float64(len(b.WonItems)) / float64(bidsPlaced)) * 100
+		}
+
+		// Calculate budget utilization with NaN protection
+		budgetUtilization := 0.0
+		if b.Budget > 0 {
+			budgetUtilization = (b.TotalSpent / b.Budget) * 100
+		}
+
+		// Ensure no NaN or Inf values
+		if isNaNOrInf(avgBidAmount) {
+			avgBidAmount = 0.0
+		}
+		if isNaNOrInf(successRate) {
+			successRate = 0.0
+		}
+		if isNaNOrInf(budgetUtilization) {
+			budgetUtilization = 0.0
 		}
 
 		bidderStats[i] = map[string]interface{}{
@@ -185,8 +210,8 @@ func (r *Reporter) generateBidderAnalysis(bidders []*bidder.Bidder, results []au
 			"bids_placed":        bidsPlaced,
 			"total_bid_amount":   totalBidAmount,
 			"avg_bid_amount":     avgBidAmount,
-			"success_rate":       float64(len(b.WonItems)) / float64(bidsPlaced) * 100,
-			"budget_utilization": (b.TotalSpent / b.Budget) * 100,
+			"success_rate":       successRate,
+			"budget_utilization": budgetUtilization,
 		}
 	}
 
@@ -332,4 +357,9 @@ func min(a, b int) int {
 		return a
 	}
 	return b
+}
+
+// Helper function to check for NaN or Inf values
+func isNaNOrInf(f float64) bool {
+	return math.IsNaN(f) || math.IsInf(f, 0)
 }
