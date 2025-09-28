@@ -1,0 +1,44 @@
+{
+  "auction_id": 27,
+  "item_id": 27,
+  "item_name": "Gold Chain",
+  "status": "COMPLETED",
+  "start_time": "2025-09-28T18:39:45.338442+05:30",
+  "end_time": "2025-09-28T18:40:45.3394564+05:30",
+  "duration": 60001014400,
+  "total_bids": 5,
+  "winner_id": 96,
+  "winning_bid": 44.73238979546955,
+  "bids": [
+    {
+      "bidder_id": 96,
+      "auction_id": 27,
+      "amount": 44.73238979546955,
+      "timestamp": "2025-09-28T18:39:48.1019104+05:30"
+    },
+    {
+      "bidder_id": 9,
+      "auction_id": 27,
+      "amount": 38.00568308849362,
+      "timestamp": "2025-09-28T18:39:48.1142797+05:30"
+    },
+    {
+      "bidder_id": 95,
+      "auction_id": 27,
+      "amount": 30.650584574186322,
+      "timestamp": "2025-09-28T18:39:48.1142797+05:30"
+    },
+    {
+      "bidder_id": 2,
+      "auction_id": 27,
+      "amount": 42.48679905029392,
+      "timestamp": "2025-09-28T18:39:48.1158696+05:30"
+    },
+    {
+      "bidder_id": 6,
+      "auction_id": 27,
+      "amount": 38.00568308849362,
+      "timestamp": "2025-09-28T18:39:48.1158696+05:30"
+    }
+  ]
+}

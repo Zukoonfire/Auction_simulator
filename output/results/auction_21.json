@@ -1,0 +1,86 @@
+{
+  "auction_id": 21,
+  "item_id": 21,
+  "item_name": "Vintage Print",
+  "status": "COMPLETED",
+  "start_time": "2025-09-28T18:39:45.3367133+05:30",
+  "end_time": "2025-09-28T18:40:45.336819+05:30",
+  "duration": 60000105700,
+  "total_bids": 12,
+  "winner_id": 79,
+  "winning_bid": 1811.576241631709,
+  "bids": [
+    {
+      "bidder_id": 12,
+      "auction_id": 21,
+      "amount": 573.6653858527151,
+      "timestamp": "2025-09-28T18:39:47.4975928+05:30"
+    },
+    {
+      "bidder_id": 79,
+      "auction_id": 21,
+      "amount": 1811.576241631709,
+      "timestamp": "2025-09-28T18:39:47.4975928+05:30"
+    },
+    {
+      "bidder_id": 42,
+      "auction_id": 21,
+      "amount": 337.32694787204434,
+      "timestamp": "2025-09-28T18:39:47.4975928+05:30"
+    },
+    {
+      "bidder_id": 95,
+      "auction_id": 21,
+      "amount": 313.9729317351147,
+      "timestamp": "2025-09-28T18:39:47.4983305+05:30"
+    },
+    {
+      "bidder_id": 53,
+      "auction_id": 21,
+      "amount": 266.2913413716809,
+      "timestamp": "2025-09-28T18:39:47.4983305+05:30"
+    },
+    {
+      "bidder_id": 92,
+      "auction_id": 21,
+      "amount": 1044.6020720222243,
+      "timestamp": "2025-09-28T18:39:47.4983305+05:30"
+    },
+    {
+      "bidder_id": 9,
+      "auction_id": 21,
+      "amount": 898.011704053747,
+      "timestamp": "2025-09-28T18:39:47.5030546+05:30"
+    },
+    {
+      "bidder_id": 30,
+      "auction_id": 21,
+      "amount": 1296.6653895199802,
+      "timestamp": "2025-09-28T18:39:47.5030546+05:30"
+    },
+    {
+      "bidder_id": 10,
+      "auction_id": 21,
+      "amount": 858.3128307064759,
+      "timestamp": "2025-09-28T18:39:47.5051522+05:30"
+    },
+    {
+      "bidder_id": 1,
+      "auction_id": 21,
+      "amount": 286.5260139274646,
+      "timestamp": "2025-09-28T18:39:47.5066826+05:30"
+    },
+    {
+      "bidder_id": 6,
+      "auction_id": 21,
+      "amount": 1066.9807830373165,
+      "timestamp": "2025-09-28T18:39:47.5085434+05:30"
+    },
+    {
+      "bidder_id": 8,
+      "auction_id": 21,
+      "amount": 186.56344404250638,
+      "timestamp": "2025-09-28T18:39:47.5085434+05:30"
+    }
+  ]
+}

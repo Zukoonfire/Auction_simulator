@@ -1,0 +1,18 @@
+{
+  "start_time": "2025-09-28T18:39:45.320891+05:30",
+  "end_time": "2025-09-28T18:40:45.354197+05:30",
+  "first_auction_start": "2025-09-28T18:39:45.3316178+05:30",
+  "last_auction_end": "2025-09-28T18:40:45.3534468+05:30",
+  "total_duration": 60033306000,
+  "auction_phase_duration": 60021829000,
+  "checkpoints": {
+    "first_auction_start": "2025-09-28T18:39:45.3316178+05:30",
+    "last_auction_end": "2025-09-28T18:40:45.3534468+05:30",
+    "simulation_end": "2025-09-28T18:40:45.354197+05:30",
+    "simulation_start": "2025-09-28T18:39:45.320891+05:30"
+  },
+  "durations": {
+    "auction_phase": 60021829000,
+    "total_simulation": 60033306000
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "auction_id": 35,
+  "item_id": 35,
+  "item_name": "Wireless Headphones",
+  "status": "COMPLETED",
+  "start_time": "2025-09-28T18:39:45.3396668+05:30",
+  "end_time": "2025-09-28T18:40:45.3402574+05:30",
+  "duration": 60000590600,
+  "total_bids": 11,
+  "winner_id": 10,
+  "winning_bid": 819.8674736733259,
+  "bids": [
+    {
+      "bidder_id": 53,
+      "auction_id": 35,
+      "amount": 259.07497516306813,
+      "timestamp": "2025-09-28T18:39:48.9164565+05:30"
+    },
+    {
+      "bidder_id": 10,
+      "auction_id": 35,
+      "amount": 819.8674736733259,
+      "timestamp": "2025-09-28T18:39:48.9186016+05:30"
+    },
+    {
+      "bidder_id": 20,
+      "auction_id": 35,
+      "amount": 494.02216190512155,
+      "timestamp": "2025-09-28T18:39:48.9300864+05:30"
+    },
+    {
+      "bidder_id": 83,
+      "auction_id": 35,
+      "amount": 449.97013848352725,
+      "timestamp": "2025-09-28T18:39:48.932101+05:30"
+    },
+    {
+      "bidder_id": 95,
+      "auction_id": 35,
+      "amount": 313.9729317351147,
+      "timestamp": "2025-09-28T18:39:48.932101+05:30"
+    },
+    {
+      "bidder_id": 6,
+      "auction_id": 35,
+      "amount": 443.92199183241627,
+      "timestamp": "2025-09-28T18:39:48.9362231+05:30"
+    },
+    {
+      "bidder_id": 9,
+      "auction_id": 35,
+      "amount": 443.92199183241627,
+      "timestamp": "2025-09-28T18:39:48.9362231+05:30"
+    },
+    {
+      "bidder_id": 46,
+      "auction_id": 35,
+      "amount": 148.37496140511647,
+      "timestamp": "2025-09-28T18:39:48.9379776+05:30"
+    },
+    {
+      "bidder_id": 36,
+      "auction_id": 35,
+      "amount": 279.6610598841721,
+      "timestamp": "2025-09-28T18:39:48.9383294+05:30"
+    },
+    {
+      "bidder_id": 41,
+      "auction_id": 35,
+      "amount": 533.9410863966576,
+      "timestamp": "2025-09-28T18:39:48.9383294+05:30"
+    },
+    {
+      "bidder_id": 45,
+      "auction_id": 35,
+      "amount": 533.9410863966576,
+      "timestamp": "2025-09-28T18:39:48.9391048+05:30"
+    }
+  ]
+}

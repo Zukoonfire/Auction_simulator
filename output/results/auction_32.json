@@ -1,0 +1,80 @@
+{
+  "auction_id": 32,
+  "item_id": 32,
+  "item_name": "Emerald Ring",
+  "status": "COMPLETED",
+  "start_time": "2025-09-28T18:39:45.3403098+05:30",
+  "end_time": "2025-09-28T18:40:45.3407967+05:30",
+  "duration": 60000486900,
+  "total_bids": 11,
+  "winner_id": 96,
+  "winning_bid": 224.91272994582584,
+  "bids": [
+    {
+      "bidder_id": 86,
+      "auction_id": 32,
+      "amount": 145.99114856764226,
+      "timestamp": "2025-09-28T18:39:48.6098017+05:30"
+    },
+    {
+      "bidder_id": 55,
+      "auction_id": 32,
+      "amount": 219.20423237428693,
+      "timestamp": "2025-09-28T18:39:48.6101109+05:30"
+    },
+    {
+      "bidder_id": 51,
+      "auction_id": 32,
+      "amount": 207.45192170517382,
+      "timestamp": "2025-09-28T18:39:48.6101109+05:30"
+    },
+    {
+      "bidder_id": 96,
+      "auction_id": 32,
+      "amount": 224.91272994582584,
+      "timestamp": "2025-09-28T18:39:48.6101109+05:30"
+    },
+    {
+      "bidder_id": 30,
+      "auction_id": 32,
+      "amount": 125.8037869209417,
+      "timestamp": "2025-09-28T18:39:48.6120428+05:30"
+    },
+    {
+      "bidder_id": 37,
+      "auction_id": 32,
+      "amount": 154.74810209125394,
+      "timestamp": "2025-09-28T18:39:48.6128973+05:30"
+    },
+    {
+      "bidder_id": 100,
+      "auction_id": 32,
+      "amount": 147.9670915756017,
+      "timestamp": "2025-09-28T18:39:48.6172308+05:30"
+    },
+    {
+      "bidder_id": 1,
+      "auction_id": 32,
+      "amount": 154.19138723529727,
+      "timestamp": "2025-09-28T18:39:48.6204206+05:30"
+    },
+    {
+      "bidder_id": 8,
+      "auction_id": 32,
+      "amount": 154.19138723529727,
+      "timestamp": "2025-09-28T18:39:48.6204206+05:30"
+    },
+    {
+      "bidder_id": 6,
+      "auction_id": 32,
+      "amount": 141.14011714393624,
+      "timestamp": "2025-09-28T18:39:48.6350144+05:30"
+    },
+    {
+      "bidder_id": 9,
+      "auction_id": 32,
+      "amount": 141.14011714393624,
+      "timestamp": "2025-09-28T18:39:48.6354633+05:30"
+    }
+  ]
+}

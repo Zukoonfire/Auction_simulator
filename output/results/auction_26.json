@@ -1,0 +1,110 @@
+{
+  "auction_id": 26,
+  "item_id": 26,
+  "item_name": "Bluetooth Speaker",
+  "status": "COMPLETED",
+  "start_time": "2025-09-28T18:39:45.338442+05:30",
+  "end_time": "2025-09-28T18:40:45.3394564+05:30",
+  "duration": 60001014400,
+  "total_bids": 16,
+  "winner_id": 50,
+  "winning_bid": 2336.7525702077146,
+  "bids": [
+    {
+      "bidder_id": 53,
+      "auction_id": 26,
+      "amount": 267.3937233029906,
+      "timestamp": "2025-09-28T18:39:48.0014602+05:30"
+    },
+    {
+      "bidder_id": 52,
+      "auction_id": 26,
+      "amount": 765.1330931222752,
+      "timestamp": "2025-09-28T18:39:48.0061101+05:30"
+    },
+    {
+      "bidder_id": 11,
+      "auction_id": 26,
+      "amount": 830.7286204364756,
+      "timestamp": "2025-09-28T18:39:48.0068699+05:30"
+    },
+    {
+      "bidder_id": 77,
+      "auction_id": 26,
+      "amount": 1295.3126123029606,
+      "timestamp": "2025-09-28T18:39:48.0105181+05:30"
+    },
+    {
+      "bidder_id": 16,
+      "auction_id": 26,
+      "amount": 1971.4930408400194,
+      "timestamp": "2025-09-28T18:39:48.0105181+05:30"
+    },
+    {
+      "bidder_id": 83,
+      "auction_id": 26,
+      "amount": 431.27782048205205,
+      "timestamp": "2025-09-28T18:39:48.0105181+05:30"
+    },
+    {
+      "bidder_id": 10,
+      "auction_id": 26,
+      "amount": 834.2930190416861,
+      "timestamp": "2025-09-28T18:39:48.0105181+05:30"
+    },
+    {
+      "bidder_id": 65,
+      "auction_id": 26,
+      "amount": 765.1330931222752,
+      "timestamp": "2025-09-28T18:39:48.0105181+05:30"
+    },
+    {
+      "bidder_id": 17,
+      "auction_id": 26,
+      "amount": 1923.9673560856945,
+      "timestamp": "2025-09-28T18:39:48.0141741+05:30"
+    },
+    {
+      "bidder_id": 100,
+      "auction_id": 26,
+      "amount": 928.4722250171122,
+      "timestamp": "2025-09-28T18:39:48.0141741+05:30"
+    },
+    {
+      "bidder_id": 9,
+      "auction_id": 26,
+      "amount": 780.02747303601,
+      "timestamp": "2025-09-28T18:39:48.0141741+05:30"
+    },
+    {
+      "bidder_id": 3,
+      "auction_id": 26,
+      "amount": 812.2914838131882,
+      "timestamp": "2025-09-28T18:39:48.0141741+05:30"
+    },
+    {
+      "bidder_id": 6,
+      "auction_id": 26,
+      "amount": 780.02747303601,
+      "timestamp": "2025-09-28T18:39:48.0156561+05:30"
+    },
+    {
+      "bidder_id": 90,
+      "auction_id": 26,
+      "amount": 2144.6576566622366,
+      "timestamp": "2025-09-28T18:39:48.019875+05:30"
+    },
+    {
+      "bidder_id": 50,
+      "auction_id": 26,
+      "amount": 2336.7525702077146,
+      "timestamp": "2025-09-28T18:39:48.019875+05:30"
+    },
+    {
+      "bidder_id": 76,
+      "auction_id": 26,
+      "amount": 377.64804268138755,
+      "timestamp": "2025-09-28T18:39:48.019875+05:30"
+    }
+  ]
+}

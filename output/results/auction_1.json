@@ -1,0 +1,86 @@
+{
+  "auction_id": 1,
+  "item_id": 1,
+  "item_name": "Van",
+  "status": "COMPLETED",
+  "start_time": "2025-09-28T18:39:45.3336604+05:30",
+  "end_time": "2025-09-28T18:40:45.3337919+05:30",
+  "duration": 60000131500,
+  "total_bids": 12,
+  "winner_id": 38,
+  "winning_bid": 7640.772319859779,
+  "bids": [
+    {
+      "bidder_id": 9,
+      "auction_id": 1,
+      "amount": 898.011704053747,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    },
+    {
+      "bidder_id": 72,
+      "auction_id": 1,
+      "amount": 3737.4869991791033,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    },
+    {
+      "bidder_id": 75,
+      "auction_id": 1,
+      "amount": 174.02537210983095,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    },
+    {
+      "bidder_id": 39,
+      "auction_id": 1,
+      "amount": 124.53343558778705,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    },
+    {
+      "bidder_id": 74,
+      "auction_id": 1,
+      "amount": 183.10556381189664,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    },
+    {
+      "bidder_id": 38,
+      "auction_id": 1,
+      "amount": 7640.772319859779,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    },
+    {
+      "bidder_id": 30,
+      "auction_id": 1,
+      "amount": 5307.063541269237,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    },
+    {
+      "bidder_id": 27,
+      "auction_id": 1,
+      "amount": 329.23250327377855,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    },
+    {
+      "bidder_id": 95,
+      "auction_id": 1,
+      "amount": 313.9729317351147,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    },
+    {
+      "bidder_id": 6,
+      "auction_id": 1,
+      "amount": 6539.404302383716,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    },
+    {
+      "bidder_id": 70,
+      "auction_id": 1,
+      "amount": 4136.522145995136,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    },
+    {
+      "bidder_id": 20,
+      "auction_id": 1,
+      "amount": 3802.41146340052,
+      "timestamp": "2025-09-28T18:39:45.486057+05:30"
+    }
+  ]
+}

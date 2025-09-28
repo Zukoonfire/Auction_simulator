@@ -1,0 +1,74 @@
+{
+  "auction_id": 20,
+  "item_id": 20,
+  "item_name": "Silver Bracelet",
+  "status": "COMPLETED",
+  "start_time": "2025-09-28T18:39:45.3367133+05:30",
+  "end_time": "2025-09-28T18:40:45.336819+05:30",
+  "duration": 60000105700,
+  "total_bids": 10,
+  "winner_id": 55,
+  "winning_bid": 269.7746006994107,
+  "bids": [
+    {
+      "bidder_id": 51,
+      "auction_id": 20,
+      "amount": 257.11909800536284,
+      "timestamp": "2025-09-28T18:39:47.3971618+05:30"
+    },
+    {
+      "bidder_id": 96,
+      "auction_id": 20,
+      "amount": 267.1734096867093,
+      "timestamp": "2025-09-28T18:39:47.3977317+05:30"
+    },
+    {
+      "bidder_id": 55,
+      "auction_id": 20,
+      "amount": 269.7746006994107,
+      "timestamp": "2025-09-28T18:39:47.3977317+05:30"
+    },
+    {
+      "bidder_id": 86,
+      "auction_id": 20,
+      "amount": 187.93878830439428,
+      "timestamp": "2025-09-28T18:39:47.3977317+05:30"
+    },
+    {
+      "bidder_id": 63,
+      "auction_id": 20,
+      "amount": 192.18478585841484,
+      "timestamp": "2025-09-28T18:39:47.3977317+05:30"
+    },
+    {
+      "bidder_id": 20,
+      "auction_id": 20,
+      "amount": 201.30721898931944,
+      "timestamp": "2025-09-28T18:39:47.4000727+05:30"
+    },
+    {
+      "bidder_id": 91,
+      "auction_id": 20,
+      "amount": 187.93878830439428,
+      "timestamp": "2025-09-28T18:39:47.4014966+05:30"
+    },
+    {
+      "bidder_id": 58,
+      "auction_id": 20,
+      "amount": 191.06168191261338,
+      "timestamp": "2025-09-28T18:39:47.4060514+05:30"
+    },
+    {
+      "bidder_id": 37,
+      "auction_id": 20,
+      "amount": 176.9011624766518,
+      "timestamp": "2025-09-28T18:39:47.4060514+05:30"
+    },
+    {
+      "bidder_id": 100,
+      "auction_id": 20,
+      "amount": 209.14122233731774,
+      "timestamp": "2025-09-28T18:39:47.4112633+05:30"
+    }
+  ]
+}
